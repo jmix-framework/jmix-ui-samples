@@ -12,7 +12,7 @@ import io.jmix.uisamples.entity.Employee;
 @ViewController("wizard-dialog")
 @ViewDescriptor("wizard-dialog.xml")
 @EditedEntityContainer("employeeDc")
-@DialogMode(width = "50em")
+@DialogMode(width = "50em", height = "35em")
 public class WizardDialog extends StandardDetailView<Employee> {
 
     // The stepper has checked every step on the way, so the last step completes the wizard

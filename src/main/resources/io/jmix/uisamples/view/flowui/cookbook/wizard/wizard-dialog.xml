@@ -8,7 +8,7 @@
             <instance id="addressDc" property="address"/>
         </instance>
     </data>
-    <layout>
+    <layout expand="wizard">
         <stepper id="wizard" width="100%">
             <actions>
                 <action id="backAction" type="stepper_back"/>

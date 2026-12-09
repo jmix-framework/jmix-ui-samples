@@ -1,6 +1,6 @@
 <view xmlns="http://jmix.io/schema/flowui/view">
     <layout>
-        <stepper id="stepper" width="100%">
+        <stepper id="stepper" width="100%" height="21em">
             <actions>
                 <action id="backAction" type="stepper_back"/>
                 <action id="nextAction" type="stepper_next"/>
