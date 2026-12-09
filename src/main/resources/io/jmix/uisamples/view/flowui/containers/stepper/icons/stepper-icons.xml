@@ -1,0 +1,36 @@
+<view xmlns="http://jmix.io/schema/flowui/view">
+    <layout>
+        <stepper id="stepper" width="100%">
+            <actions>
+                <action id="backAction" type="stepper_back"/>
+                <action id="nextAction" type="stepper_next"/>
+            </actions>
+            <step id="accountStep" label="msg://accountStep.label" description="msg://accountStep.description"
+                  icon="USER">
+                <formLayout>
+                    <textField label="msg://usernameField.label"/>
+                </formLayout>
+            </step>
+            <step id="contactsStep" label="msg://contactsStep.label" description="msg://contactsStep.description"
+                  icon="ENVELOPE">
+                <formLayout>
+                    <textField label="msg://emailField.label"/>
+                </formLayout>
+            </step>
+            <step id="deliveryStep" label="msg://deliveryStep.label" description="msg://deliveryStep.description"
+                  icon="TRUCK">
+                <formLayout>
+                    <textField label="msg://addressField.label"/>
+                </formLayout>
+            </step>
+            <step id="confirmStep" label="msg://confirmStep.label" description="msg://confirmStep.description"
+                  icon="FLAG_CHECKERED">
+                <span text="msg://confirmMessage.text"/>
+            </step>
+        </stepper>
+        <hbox>
+            <button action="stepper.backAction"/>
+            <button action="stepper.nextAction" iconAfterText="true"/>
+        </hbox>
+    </layout>
+</view>

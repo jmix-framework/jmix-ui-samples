@@ -20,7 +20,7 @@
     <menu id="components-root" url="flow-ui/vc/components">
         <overview id="components" location="components/overview/components-overview.xml"/>
         <item id="avatar" page="avatar"/>
-        <menu id="badge" isNew="true">
+        <menu id="badge">
             <item id="badge-simple"/>
             <item id="badge-icons"/>
             <item id="badge-dataaware">
@@ -167,7 +167,7 @@
                     <file name="io/jmix/uisamples/entity/Customer.java"/>
                 </otherFiles>
             </item>
-            <item id="data-grid-popover-renderer" page="dataGrid" anchor="renderers" splitEnabled="true" isNew="true">
+            <item id="data-grid-popover-renderer" page="dataGrid" anchor="renderers" splitEnabled="true">
                 <otherFiles>
                     <file name="io/jmix/uisamples/entity/Contract.java"/>
                 </otherFiles>
@@ -250,7 +250,7 @@
                     <file name="io/jmix/uisamples/entity/Task.java"/>
                 </otherFiles>
             </item>
-            <item id="data-grid-tree-custom-renderer" page="treeDataGrid" splitEnabled="true" isNew="true">
+            <item id="data-grid-tree-custom-renderer" page="treeDataGrid" splitEnabled="true">
                 <otherFiles>
                     <file name="io/jmix/uisamples/entity/Task.java"/>
                 </otherFiles>
@@ -260,7 +260,7 @@
                     <file name="io/jmix/uisamples/entity/Task.java"/>
                 </otherFiles>
             </item>
-            <item id="data-grid-tree-filter" page="treeDataGrid" anchor="showOrphans" splitEnabled="true" isNew="true">
+            <item id="data-grid-tree-filter" page="treeDataGrid" anchor="showOrphans" splitEnabled="true">
                 <otherFiles>
                     <file name="io/jmix/uisamples/view/flowui/components/datagrid/treefilter/TreeAncestorsLoader.java"/>
                     <file name="io/jmix/uisamples/entity/Task.java"/>
@@ -404,7 +404,7 @@
             </item>
         </menu>
         <menu id="icon">
-            <item id="icon-all" page="icon" splitEnabled="true" isNew="true"/>
+            <item id="icon-all" page="icon" splitEnabled="true"/>
             <item id="icon-simple" page="icon"/>
         </menu>
         <menu id="image" url="flow-ui/vc/html-components">
@@ -506,7 +506,7 @@
             </item>
             <item id="password-field-theme-variant" page="passwordField"/>
         </menu>
-        <menu id="popover" isNew="true">
+        <menu id="popover">
             <item id="popover-simple" page="popover"/>
             <item id="popover-triggers" page="popover" anchor="opening-and-closing"/>
             <item id="popover-position" page="popover" anchor="about-positioning" splitEnabled="true"/>
@@ -566,7 +566,7 @@
                 </otherFiles>
             </item>
         </menu>
-        <menu id="range-slider" isNew="true">
+        <menu id="range-slider">
             <item id="range-slider-simple"/>
             <item id="range-slider-filter" splitEnabled="true">
                 <otherFiles>
@@ -609,7 +609,7 @@
                 </otherFiles>
             </item>
         </menu>
-        <menu id="slider" isNew="true">
+        <menu id="slider">
             <item id="slider-simple"/>
             <item id="slider-dataaware">
                 <otherFiles>
@@ -617,7 +617,7 @@
                 </otherFiles>
             </item>
         </menu>
-        <item id="svg" page="svg" isNew="true">
+        <item id="svg" page="svg">
             <otherFiles>
                 <file name="META-INF/resources/svg/bar-chart.svg"/>
             </otherFiles>
@@ -833,7 +833,7 @@
                     <file name="io/jmix/uisamples/entity/Customer.java"/>
                 </otherFiles>
             </item>
-            <item id="side-panel-layout-resizable" page="sidePanelLayout" splitEnabled="true" isNew="true">
+            <item id="side-panel-layout-resizable" page="sidePanelLayout" splitEnabled="true">
                 <otherFiles>
                     <file name="io/jmix/uisamples/entity/Customer.java"/>
                 </otherFiles>
@@ -842,6 +842,20 @@
         <menu id="split">
             <item id="split-simple" page="split"/>
             <item id="split-theme-variant" page="split"/>
+        </menu>
+        <menu id="stepper" isNew="true">
+            <item id="stepper-simple" page="stepper"/>
+            <item id="stepper-dataaware" page="stepper">
+                <otherFiles>
+                    <file name="io/jmix/uisamples/entity/Customer.java"/>
+                </otherFiles>
+            </item>
+            <item id="stepper-validation" page="stepper"/>
+            <item id="stepper-confirmation" page="stepper"/>
+            <item id="stepper-hidden-steps" page="stepper"/>
+            <item id="stepper-vertical" page="stepper"/>
+            <item id="stepper-icons" page="stepper"/>
+            <item id="stepper-theme-variant" page="stepper"/>
         </menu>
         <menu id="tabsheet">
             <item id="tabsheet-simple" page="tabSheet"/>
@@ -1010,10 +1024,8 @@
                             <file name="io/jmix/uisamples/entity/DateValueVolume.java"/>
                         </otherFiles>
                     </item>
-                    <item id="line-series-step" page="chart" anchor="series" splitEnabled="true"
-                          isNew="true"/>
-                    <item id="line-series-large" page="chart" anchor="series" splitEnabled="true"
-                          isNew="true"/>
+                    <item id="line-series-step" page="chart" anchor="series" splitEnabled="true"/>
+                    <item id="line-series-large" page="chart" anchor="series" splitEnabled="true"/>
                 </menu>
                 <menu id="bar-series">
                     <item id="bar-series-simple" page="chart" anchor="series" splitEnabled="true">
@@ -1026,24 +1038,19 @@
                             <file name="io/jmix/uisamples/entity/TransportCount.java"/>
                         </otherFiles>
                     </item>
-                    <item id="bar-series-horizontal" page="chart" anchor="series" splitEnabled="true"
-                          isNew="true">
+                    <item id="bar-series-horizontal" page="chart" anchor="series" splitEnabled="true">
                         <otherFiles>
                             <file name="io/jmix/uisamples/entity/CountryLitres.java"/>
                         </otherFiles>
                     </item>
-                    <item id="bar-series-mixed" page="chart" anchor="series" splitEnabled="true"
-                          isNew="true"/>
-                    <item id="bar-series-waterfall" page="chart" anchor="series" splitEnabled="true"
-                          isNew="true"/>
-                    <item id="bar-series-polar" page="chart" anchor="series" splitEnabled="true"
-                          isNew="true">
+                    <item id="bar-series-mixed" page="chart" anchor="series" splitEnabled="true"/>
+                    <item id="bar-series-waterfall" page="chart" anchor="series" splitEnabled="true"/>
+                    <item id="bar-series-polar" page="chart" anchor="series" splitEnabled="true">
                         <otherFiles>
                             <file name="io/jmix/uisamples/entity/CountryLitres.java"/>
                         </otherFiles>
                     </item>
-                    <item id="bar-series-race" page="chart" anchor="series" splitEnabled="true"
-                          isNew="true"/>
+                    <item id="bar-series-race" page="chart" anchor="series" splitEnabled="true"/>
                 </menu>
                 <menu id="pie-series">
                     <item id="pie-series-simple" page="chart" anchor="series" splitEnabled="true">
@@ -1065,8 +1072,7 @@
                         </otherFiles>
                     </item>
                     <item id="effect-scatter-series" page="chart" anchor="series" splitEnabled="true"/>
-                    <item id="scatter-series-large" page="chart" anchor="series" splitEnabled="true"
-                          isNew="true"/>
+                    <item id="scatter-series-large" page="chart" anchor="series" splitEnabled="true"/>
                 </menu>
                 <menu id="radar-series">
                     <item id="radar-series-simple" page="chart" anchor="series" splitEnabled="true">
@@ -1085,7 +1091,7 @@
                         </otherFiles>
                     </item>
                 </menu>
-                <menu id="boxplot-series" isNew="true">
+                <menu id="boxplot-series">
                     <item id="boxplot-series-simple" page="chart" anchor="series" splitEnabled="true"/>
                     <item id="boxplot-series-multiple" page="chart" anchor="series" splitEnabled="true">
                         <otherFiles>
@@ -1107,8 +1113,7 @@
                     <item id="gauge-series-multiple-needles" page="chart" anchor="series"
                           splitEnabled="true"/>
                     <item id="gauge-series-colorized" page="chart" anchor="series" splitEnabled="true"/>
-                    <item id="gauge-series-ring" page="chart" anchor="series" splitEnabled="true"
-                          isNew="true"/>
+                    <item id="gauge-series-ring" page="chart" anchor="series" splitEnabled="true"/>
                 </menu>
             </menu>
             <menu id="data-items">
@@ -1141,7 +1146,7 @@
                 </item>
                 <item id="chart-native-json" page="chart" anchor="native-json" splitEnabled="true"/>
                 <item id="chart-export" page="chart" anchor="tool-box" splitEnabled="true"/>
-                <item id="chart-click-event" page="chart" splitEnabled="true" isNew="true">
+                <item id="chart-click-event" page="chart" splitEnabled="true">
                     <otherFiles>
                         <file name="io/jmix/uisamples/entity/CountryLitres.java"/>
                     </otherFiles>
@@ -1500,7 +1505,7 @@
             </item>
         </menu>
 
-        <menu id="ai-chat-root" url="ai-chat" isNew="true">
+        <menu id="ai-chat-root" url="ai-chat">
             <menu id="ai-chat">
                 <item id="ai-chat-simple" page="aiChat" splitEnabled="true">
                     <otherFiles>
@@ -1596,7 +1601,7 @@
                 <file name="io/jmix/uisamples/view/flowui/customcomponents/fromscratch/ThemeToggleRegistration.java"/>
             </otherFiles>
         </item>
-        <menu id="native-select" isNew="true">
+        <menu id="native-select">
             <item id="native-select-simple" page="visual-components">
                 <otherFiles>
                     <file name="io/jmix/uisamples/component/nativeselect/NativeSelect.java"/>
@@ -1828,12 +1833,10 @@
                     <file name="io/jmix/uisamples/rest/CustomFileDownloadController.java"/>
                 </otherFiles>
             </item>
-            <item id="wizard">
+            <item id="wizard" isNew="true">
                 <otherFiles>
                     <file name="io/jmix/uisamples/view/flowui/cookbook/wizard/WizardDialog.java"/>
                     <file name="io/jmix/uisamples/view/flowui/cookbook/wizard/wizard-dialog.xml"/>
-                    <file name="io/jmix/uisamples/view/flowui/cookbook/wizard/WizardStep.java"/>
-                    <file name="{currentTheme}/cookbook/wizard-dialog.css"/>
                     <file name="io/jmix/uisamples/view/flowui/cookbook/wizard/step/FirstStep.java"/>
                     <file name="io/jmix/uisamples/view/flowui/cookbook/wizard/step/first-step.xml"/>
                     <file name="io/jmix/uisamples/view/flowui/cookbook/wizard/step/SecondStep.java"/>

@@ -1,0 +1,38 @@
+<view xmlns="http://jmix.io/schema/flowui/view">
+    <data>
+        <instance id="customerDc"
+                  class="io.jmix.uisamples.entity.Customer"/>
+    </data>
+    <layout>
+        <stepper id="stepper" width="100%">
+            <actions>
+                <action id="backAction" type="stepper_back"/>
+                <action id="nextAction" type="stepper_next"/>
+                <action id="finishAction" type="stepper_finish"/>
+            </actions>
+            <step id="nameStep" label="msg://nameStep.label" description="msg://nameStep.description">
+                <formLayout dataContainer="customerDc">
+                    <textField property="name"/>
+                    <textField property="lastName"/>
+                </formLayout>
+            </step>
+            <step id="contactsStep" label="msg://contactsStep.label" description="msg://contactsStep.description">
+                <formLayout dataContainer="customerDc">
+                    <emailField property="email"/>
+                </formLayout>
+            </step>
+            <step id="detailsStep" label="msg://detailsStep.label" description="msg://detailsStep.description">
+                <formLayout dataContainer="customerDc">
+                    <integerField property="age"/>
+                    <select property="grade"/>
+                    <checkbox property="active"/>
+                </formLayout>
+            </step>
+        </stepper>
+        <hbox>
+            <button action="stepper.backAction"/>
+            <button action="stepper.nextAction" iconAfterText="true"/>
+            <button action="stepper.finishAction" themeNames="primary"/>
+        </hbox>
+    </layout>
+</view>

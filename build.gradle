@@ -9,7 +9,8 @@ apply plugin: 'org.springframework.boot'
 apply plugin: 'com.vaadin'
 
 jmix {
-    bomVersion = '3.1.0'
+    // todo kd, replace by stable version
+    bomVersion = '3.2.999-SNAPSHOT'
 }
 
 group = 'io.jmix.uisamples'

@@ -1,0 +1,35 @@
+<view xmlns="http://jmix.io/schema/flowui/view">
+    <layout>
+        <stepper id="stepper" width="100%">
+            <actions>
+                <action id="backAction" type="stepper_back"/>
+                <action id="nextAction" type="stepper_next"/>
+                <action id="finishAction" type="stepper_finish"/>
+            </actions>
+            <step id="cartStep" label="msg://cartStep.label" description="msg://cartStep.description">
+                <formLayout>
+                    <span text="msg://cartSummary.text"/>
+                    <checkbox id="onlinePaymentField" label="msg://onlinePaymentField.label"/>
+                </formLayout>
+            </step>
+            <step id="deliveryStep" label="msg://deliveryStep.label" description="msg://deliveryStep.description">
+                <formLayout>
+                    <textField label="msg://addressField.label"/>
+                </formLayout>
+            </step>
+            <step id="paymentStep" label="msg://paymentStep.label" description="msg://paymentStep.description">
+                <formLayout>
+                    <textField label="msg://cardNumberField.label"/>
+                </formLayout>
+            </step>
+            <step id="confirmStep" label="msg://confirmStep.label" description="msg://confirmStep.description">
+                <span text="msg://confirmMessage.text"/>
+            </step>
+        </stepper>
+        <hbox>
+            <button action="stepper.backAction"/>
+            <button action="stepper.nextAction" iconAfterText="true"/>
+            <button action="stepper.finishAction" themeNames="primary"/>
+        </hbox>
+    </layout>
+</view>

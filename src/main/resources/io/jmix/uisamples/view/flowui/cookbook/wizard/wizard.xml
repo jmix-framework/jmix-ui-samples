@@ -1,5 +1,5 @@
 <view xmlns="http://jmix.io/schema/flowui/view">
     <layout>
-        <button id="button" text="Open wizard" icon="MAGIC" themeNames="primary"/>
+        <button id="button" text="msg://button.text" icon="MAGIC" themeNames="primary"/>
     </layout>
 </view>

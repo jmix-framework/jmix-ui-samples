@@ -424,7 +424,7 @@ public class MainView extends StandardMainView {
                     menu.removeMenuItem(item);
                 } else if (!matchesQuery(item.getTitle(), searchValue)
                         || showNew && item.getSuffixComponent() == null) {
-                    removeNotRequestedItems(menuItem.getChildItems(), searchValue);
+                    removeNotRequestedItems(List.copyOf(menuItem.getChildItems()), searchValue);
                 }
             } else if (!matchesQuery(item.getTitle(), searchValue)
                     || showNew && item.getSuffixComponent() == null) {

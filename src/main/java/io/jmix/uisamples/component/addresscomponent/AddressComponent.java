@@ -3,7 +3,10 @@ package io.jmix.uisamples.component.addresscomponent;
 import com.vaadin.flow.component.Component;
 import com.vaadin.flow.component.Composite;
 import io.jmix.core.DataManager;
+import io.jmix.core.MessageTools;
+import io.jmix.core.Metadata;
 import io.jmix.core.Sort;
+import io.jmix.core.metamodel.model.MetaClass;
 import io.jmix.flowui.UiComponents;
 import io.jmix.flowui.component.ComponentContainer;
 import io.jmix.flowui.component.combobox.EntityComboBox;
@@ -36,21 +39,25 @@ public class AddressComponent extends Composite<JmixFormLayout> implements Compo
     private final TypedTextField<String> addressLine;
 
     @SuppressWarnings({"unchecked"})
-    public AddressComponent(UiComponents uiComponents, DataComponents dataComponents, DataManager dataManager) {
+    public AddressComponent(UiComponents uiComponents, DataComponents dataComponents, DataManager dataManager,
+                            Metadata metadata, MessageTools messageTools) {
         this.dataManager = dataManager;
+
+        // The labels are the captions of the Address attributes, so they follow the locale
+        MetaClass addressMetaClass = metadata.getClass(Address.class);
 
         zipField = uiComponents.create(TypedTextField.class);
         zipField.setMaxLength(32);
-        zipField.setLabel("Zip");
+        zipField.setLabel(messageTools.getPropertyCaption(addressMetaClass, "zip"));
 
         countryEntityComboBox = uiComponents.create(EntityComboBox.class);
-        countryEntityComboBox.setLabel("Country");
+        countryEntityComboBox.setLabel(messageTools.getPropertyCaption(addressMetaClass, "country"));
 
         cityEntityComboBox = uiComponents.create(EntityComboBox.class);
-        cityEntityComboBox.setLabel("City");
+        cityEntityComboBox.setLabel(messageTools.getPropertyCaption(addressMetaClass, "city"));
 
         addressLine = uiComponents.create(TypedTextField.class);
-        addressLine.setLabel("Address Line");
+        addressLine.setLabel(messageTools.getPropertyCaption(addressMetaClass, "addressLine"));
 
         countriesContainer = dataComponents.createCollectionContainer(Country.class);
         countriesContainer.addItemChangeListener(countryItemChangeEvent -> loadCities());

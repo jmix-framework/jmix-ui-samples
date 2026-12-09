@@ -5,28 +5,28 @@
     </data>
     <content>
         <vbox padding="false" spacing="false" classNames="third-step">
-            <h4 text="Employee information confirmation"/>
-            <span text="Please check the information before saving" classNames="reminder"/>
+            <h4 text="msg://header.text"/>
+            <span text="msg://reminder.text" classNames="reminder"/>
             <hr width="100%"/>
             <div classNames="grid-container">
-                <span text="First name:" classNames="bold"/>
+                <span text="msg://firstNameLabel.text" classNames="bold"/>
                 <span dataContainer="employeeDc" property="firstName"/>
-                <span text="Last name:" classNames="bold"/>
+                <span text="msg://lastNameLabel.text" classNames="bold"/>
                 <span dataContainer="employeeDc" property="lastName"/>
-                <span text="Email:" classNames="bold"/>
+                <span text="msg://emailLabel.text" classNames="bold"/>
                 <span dataContainer="employeeDc" property="email"/>
-                <span text="Department:" classNames="bold"/>
+                <span text="msg://departmentLabel.text" classNames="bold"/>
                 <span dataContainer="employeeDc" property="department"/>
             </div>
             <hr width="100%"/>
             <div classNames="grid-container">
-                <span text="Zip:" classNames="bold"/>
+                <span text="msg://zipLabel.text" classNames="bold"/>
                 <span dataContainer="addressDc" property="zip"/>
-                <span text="Country:" classNames="bold"/>
+                <span text="msg://countryLabel.text" classNames="bold"/>
                 <span dataContainer="addressDc" property="country"/>
-                <span text="City:" classNames="bold"/>
+                <span text="msg://cityLabel.text" classNames="bold"/>
                 <span dataContainer="addressDc" property="city"/>
-                <span text="Address Line:" classNames="bold"/>
+                <span text="msg://addressLineLabel.text" classNames="bold"/>
                 <span dataContainer="addressDc" property="addressLine"/>
             </div>
         </vbox>
