@@ -1,8 +1,9 @@
 /* Predefined styles for the MainView */
 
-:where(:root),
-:where(:host) {
-    --vaadin-app-layout-drawer-width: 352px;
+.jmix-main-view-app-layout {
+    --main-view-drawer-width: 22rem;
+    --main-view-drawer-padding: max(0px, var(--aura-app-layout-inset) - var(--vaadin-padding-s));
+    --vaadin-app-layout-drawer-width: var(--main-view-drawer-width);
 }
 
 vaadin-app-layout.jmix-main-view-app-layout:not([primary-section='navbar']) {
@@ -67,6 +68,7 @@ vaadin-app-layout.jmix-main-view-app-layout[has-drawer][drawer-opened]:not([over
 }
 
 .jmix-main-view-section {
+    position: relative;
     display: flex;
     flex-direction: column;
     align-items: stretch;
@@ -92,6 +94,54 @@ vaadin-app-layout.jmix-main-view-app-layout[has-drawer][drawer-opened]:not([over
     flex-direction: column;
     flex-grow: 1;
     overflow: auto;
+    margin-inline-end: max(0px, 8px - var(--main-view-drawer-padding));
+}
+
+.main-view-drawer-handle {
+    position: absolute;
+    inset-block: var(--aura-app-layout-inset) 0;
+    inset-inline-end: calc(-1 * var(--main-view-drawer-padding));
+    width: max(8px, var(--main-view-drawer-padding));
+    cursor: ew-resize;
+    touch-action: none;
+    outline: none;
+}
+
+.main-view-drawer-handle::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0.2rem;
+    height: 2rem;
+    transform: translate(-50%, -50%);
+    border-radius: var(--vaadin-radius-m);
+    background: var(--vaadin-text-color-secondary);
+    opacity: 0;
+}
+
+.main-view-drawer-handle:hover::after,
+.main-view-drawer-handle:focus-visible::after,
+vaadin-app-layout[drawer-resizing] .main-view-drawer-handle::after {
+    opacity: 1;
+}
+
+vaadin-app-layout[drawer-resizing] {
+    --vaadin-app-layout-transition-duration: 0s;
+    cursor: ew-resize;
+    user-select: none;
+}
+
+vaadin-app-layout[overlay] .main-view-drawer-handle {
+    display: none;
+}
+
+vaadin-app-layout[overlay] .jmix-main-view-navigation {
+    margin-inline-end: 0;
+}
+
+vaadin-app-layout.jmix-main-view-app-layout[overlay] {
+    --vaadin-app-layout-drawer-width: 22rem;
 }
 
 .jmix-main-view-footer {

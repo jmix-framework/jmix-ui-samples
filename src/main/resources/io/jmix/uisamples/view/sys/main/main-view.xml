@@ -51,6 +51,7 @@
                      ariaLabel="msg://navigation.ariaLabel">
                     <listMenu id="menu" themeNames="toggle-reverse"/>
                 </nav>
+                <component id="drawerHandle" class="io.jmix.uisamples.view.sys.main.DrawerHandle"/>
             </section>
         </drawerLayout>
     </appLayout>

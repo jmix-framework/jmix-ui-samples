@@ -1,5 +1,10 @@
 /* Predefined styles for the MainView */
 
+.jmix-main-view-app-layout {
+  --main-view-drawer-width: 22rem;
+  --vaadin-app-layout-drawer-width: var(--main-view-drawer-width);
+}
+
 .jmix-main-view-header {
   box-sizing: border-box;
   display: flex;
@@ -18,6 +23,7 @@
 }
 
 .jmix-main-view-section {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: stretch;
@@ -50,6 +56,54 @@
   border-color: var(--lumo-contrast-10pct);
   flex-grow: 1;
   overflow: auto;
+  margin-inline-end: 8px;
+}
+
+.main-view-drawer-handle {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  width: 8px;
+  cursor: ew-resize;
+  touch-action: none;
+  outline: none;
+}
+
+.main-view-drawer-handle::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0.2rem;
+  height: 2rem;
+  transform: translate(-50%, -50%);
+  border-radius: var(--lumo-border-radius-m);
+  background: var(--lumo-secondary-text-color);
+  opacity: 0;
+}
+
+.main-view-drawer-handle:hover::after,
+.main-view-drawer-handle:focus-visible::after,
+vaadin-app-layout[drawer-resizing] .main-view-drawer-handle::after {
+  opacity: 1;
+}
+
+vaadin-app-layout[drawer-resizing] {
+  --vaadin-app-layout-transition-duration: 0s;
+  cursor: ew-resize;
+  user-select: none;
+}
+
+vaadin-app-layout[overlay] .main-view-drawer-handle {
+  display: none;
+}
+
+vaadin-app-layout[overlay] .jmix-main-view-navigation {
+  margin-inline-end: 0;
+}
+
+vaadin-app-layout.jmix-main-view-app-layout[overlay] {
+  --vaadin-app-layout-drawer-width: 22rem;
 }
 
 .jmix-main-view-footer {
