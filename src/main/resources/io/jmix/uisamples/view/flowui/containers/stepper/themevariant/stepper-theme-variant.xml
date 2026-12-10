@@ -6,6 +6,7 @@
             <actions>
                 <action id="backAction" type="stepper_back"/>
                 <action id="nextAction" type="stepper_next"/>
+                <action id="finishAction" type="stepper_finish"/>
             </actions>
             <step id="cartStep" label="msg://cartStep.label" description="msg://cartStep.description">
                 <span text="msg://cartSummary.text"/>
@@ -27,6 +28,7 @@
         <hbox>
             <button action="stepper.backAction"/>
             <button action="stepper.nextAction" iconAfterText="true"/>
+            <button action="stepper.finishAction" themeNames="primary"/>
         </hbox>
     </layout>
 </view>

@@ -7,10 +7,10 @@
                 <action id="finishAction" type="stepper_finish"/>
             </actions>
             <step id="cartStep" label="msg://cartStep.label" description="msg://cartStep.description">
-                <formLayout>
+                <vbox padding="false">
                     <span text="msg://cartSummary.text"/>
                     <checkbox id="onlinePaymentField" label="msg://onlinePaymentField.label"/>
-                </formLayout>
+                </vbox>
             </step>
             <step id="deliveryStep" label="msg://deliveryStep.label" description="msg://deliveryStep.description">
                 <formLayout>

@@ -93,6 +93,11 @@ vaadin-badge[theme~='paid'] {
     --vaadin-badge-border-color: transparent;
 }
 
+.jmix-list-menu .jmix-menubar-item vaadin-details-summary::part(content) {
+    padding: 1px;
+    margin: -1px;
+}
+
 /* jmix-tabsheet defaults to content-box in the Aura theme; with its 1px border
    it overflows the app-layout content area by 2px, causing a horizontal scrollbar. */
 jmix-tabsheet {

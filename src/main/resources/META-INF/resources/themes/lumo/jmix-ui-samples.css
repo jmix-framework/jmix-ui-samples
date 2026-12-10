@@ -102,6 +102,11 @@ vaadin-badge[theme~='paid'] {
     --vaadin-badge-border-color: transparent;
 }
 
+.jmix-list-menu .jmix-menubar-item vaadin-details-summary::part(content) {
+    padding: 1px;
+    margin: -1px;
+}
+
 /* workaround for https://github.com/vaadin/web-components/issues/10627 */
 vaadin-split-layout > [slot] {
     overflow: auto;
