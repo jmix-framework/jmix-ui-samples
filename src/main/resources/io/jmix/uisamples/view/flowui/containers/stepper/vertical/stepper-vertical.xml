@@ -1,5 +1,6 @@
 <view xmlns="http://jmix.io/schema/flowui/view">
     <layout>
+        <checkbox id="contentBeforeStepsField"/>
         <stepper id="stepper" orientation="VERTICAL" width="100%">
             <actions>
                 <action id="backAction" type="stepper_back"/>
