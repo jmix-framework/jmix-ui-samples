@@ -80,6 +80,7 @@
                     <file name="io/jmix/uisamples/entity/Customer.java"/>
                 </otherFiles>
             </item>
+            <item id="code-editor-suffix" page="codeEditor" splitEnabled="true" isNew="true"/>
         </menu>
         <menu id="combobox">
             <item id="combobox-simple" page="comboBox">
