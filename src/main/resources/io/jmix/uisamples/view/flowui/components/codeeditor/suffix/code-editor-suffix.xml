@@ -1,8 +1,7 @@
 <view xmlns="http://jmix.io/schema/flowui/view">
     <layout>
         <!-- tag::suffix[] sample-hide -->
-        <codeEditor id="codeEditor" label="Validation script" mode="GROOVY" width="100%" height="15em"
-                    placeholder="Enter a Groovy script that validates the value">
+        <codeEditor id="codeEditor" label="Groovy script" mode="GROOVY">
             <suffix>
                 <button id="helpButton" icon="QUESTION_CIRCLE" classNames="link-button"/>
             </suffix>
