@@ -54,6 +54,18 @@ public class KanbanTask {
     @Column(name = "TAGS")
     private String tags;
 
+    @Column(name = "SORT_ORDER")
+    private Integer sortOrder;
+
+    @Nullable
+    public Integer getSortOrder() {
+        return sortOrder;
+    }
+
+    public void setSortOrder(@Nullable Integer sortOrder) {
+        this.sortOrder = sortOrder;
+    }
+
     public Integer getProgress() {
         return progress;
     }

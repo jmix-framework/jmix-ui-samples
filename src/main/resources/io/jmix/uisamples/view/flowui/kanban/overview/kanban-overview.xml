@@ -20,6 +20,11 @@
             <text message="data-saving.description"/>
         </sample>
         <sample>
+            <image src="icons/kanban/taskOrder.png" route="kanban-task-order"/>
+            <text message="task-order.title" route="kanban-task-order" component="h4"/>
+            <text message="task-order.description"/>
+        </sample>
+        <sample>
             <image src="icons/kanban/columnActions.png" route="kanban-column-actions"/>
             <text message="column-actions.title" route="kanban-column-actions" component="h4"/>
             <text message="column-actions.description"/>

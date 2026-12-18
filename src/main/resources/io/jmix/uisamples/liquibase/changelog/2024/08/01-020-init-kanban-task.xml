@@ -22,6 +22,7 @@
             <column name="PRIORITY" type="VARCHAR(255)"/>
             <column name="DUE_DATE" type="DATE"/>
             <column name="TAGS" type="VARCHAR(255)"/>
+            <column name="SORT_ORDER" type="INT"/>
         </createTable>
     </changeSet>
     <changeSet id="2" author="uisamples">
@@ -42,6 +43,7 @@
             <column name="COLOR" value="#A020F0"/>
             <column name="PROGRESS" value="0"/>
             <column name="TAGS" value="Docs,M"/>
+            <column name="SORT_ORDER" value="2048"/>
         </insert>
         <insert tableName="KANBAN_TASK">
             <column name="ID" value="e12aa713-c8f7-4b2c-b725-4b058060eec4"/>
@@ -53,6 +55,7 @@
             <column name="PRIORITY" value="critical"/>
             <column name="DUE_DATE" value="2077-08-17"/>
             <column name="TAGS" value="Samples,L,UI"/>
+            <column name="SORT_ORDER" value="2048"/>
         </insert>
         <insert tableName="KANBAN_TASK">
             <column name="ID" value="7c349d8f-e44e-40a4-8647-7bd9c7f17894"/>
@@ -64,6 +67,7 @@
             <column name="PRIORITY" value="high"/>
             <column name="DUE_DATE" value="2024-07-25"/>
             <column name="TAGS" value="Feature,S,Core"/>
+            <column name="SORT_ORDER" value="1024"/>
         </insert>
         <insert tableName="KANBAN_TASK">
             <column name="ID" value="34690562-8474-49b3-b284-40c3c8712c55"/>
@@ -73,6 +77,7 @@
             <column name="PROGRESS" value="100"/>
             <column name="PRIORITY" value="average"/>
             <column name="TAGS" value="Demo,XS,Marketing"/>
+            <column name="SORT_ORDER" value="1024"/>
         </insert>
         <insert tableName="KANBAN_TASK">
             <column name="ID" value="3e34aabe-9d50-4188-8805-2bb36590c1dd"/>
@@ -93,6 +98,7 @@
             <column name="PROGRESS" value="23"/>
             <column name="DUE_DATE" value="2024-07-01"/>
             <column name="TAGS" value="XL,Development,Release"/>
+            <column name="SORT_ORDER" value="1024"/>
         </insert>
         <insert tableName="KANBAN_TASK">
             <column name="ID" value="29402128-c4b8-4ef5-a51c-38d8e1b058e6"/>
@@ -101,6 +107,7 @@
             <column name="ASSIGNEE_ID" value="da8aec7c-6e79-4d0c-9ec5-7190888411c9"/>
             <column name="PRIORITY" value="average"/>
             <column name="TAGS" value="Task,M"/>
+            <column name="SORT_ORDER" value="1024"/>
         </insert>
     </changeSet>
 </databaseChangeLog>

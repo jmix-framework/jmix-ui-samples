@@ -1267,6 +1267,12 @@
                     <file name="io/jmix/uisamples/entity/TaskPriority.java"/>
                 </otherFiles>
             </item>
+            <item id="kanban-task-order" isNew="true" splitEnabled="true" page="kanban">
+                <otherFiles>
+                    <file name="io/jmix/uisamples/entity/KanbanTask.java"/>
+                    <file name="io/jmix/uisamples/entity/TaskStatus.java"/>
+                </otherFiles>
+            </item>
             <item id="kanban-column-actions" splitEnabled="true"
                   url="kanban" page="kanban-styling" anchor="adding-column-actions-buttons">
                 <otherFiles>

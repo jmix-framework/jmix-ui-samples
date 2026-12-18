@@ -1,0 +1,33 @@
+<view xmlns="http://jmix.io/schema/flowui/view"
+      xmlns:kanban="http://jmix.io/schema/kanban/ui">
+    <data>
+        <collection id="kanbanTasksDc" class="io.jmix.uisamples.entity.KanbanTask">
+            <fetchPlan extends="_base"/>
+            <loader id="kanbanTasksDl">
+                <query>
+                    <![CDATA[select e from KanbanTask e]]>
+                </query>
+            </loader>
+        </collection>
+    </data>
+    <facets>
+        <dataLoadCoordinator auto="true"/>
+    </facets>
+    <layout>
+        <kanban:kanban id="kanban" dataContainer="kanbanTasksDc" autoSave="true"
+                       width="100%"
+                       height="100%">
+            <kanban:propertiesMapping id="id"
+                                      status="status"
+                                      text="name"
+                                      order="sortOrder"/>
+
+            <kanban:columns>
+                <kanban:column dataField="todo" label="msg://kanban.column.todo"/>
+                <kanban:column dataField="in_progress" label="msg://kanban.column.in_progress"/>
+                <kanban:column dataField="testing" label="msg://kanban.column.testing"/>
+                <kanban:column dataField="done" label="msg://kanban.column.done"/>
+            </kanban:columns>
+        </kanban:kanban>
+    </layout>
+</view>
