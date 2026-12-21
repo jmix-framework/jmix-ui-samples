@@ -5,29 +5,34 @@
     </header>
     <samples>
         <sample>
-            <image src="icons/fragments/simple.png" route="fragment-simple"/>
+            <image src="icons/fragments/{themeId}/simple.png" route="fragment-simple"/>
             <text message="simple.title" route="fragment-simple" component="h4"/>
             <text message="simple.description"/>
         </sample>
         <sample>
-            <image src="icons/fragments/data.png" route="fragment-data"/>
+            <image src="icons/fragments/{themeId}/data.png" route="fragment-data"/>
             <text message="data.title" route="fragment-data" component="h4"/>
             <text message="data.description"/>
         </sample>
         <sample>
-            <image src="icons/fragments/programmatic.png" route="fragment-programmatically-defined"/>
+            <image src="icons/fragments/{themeId}/programmatic.png" route="fragment-programmatically-defined"/>
             <text message="programmatic.title" route="fragment-programmatically-defined" component="h4"/>
             <text message="programmatic.description"/>
         </sample>
         <sample>
-            <image src="icons/fragments/events.png" route="fragment-events"/>
+            <image src="icons/fragments/{themeId}/events.png" route="fragment-events"/>
             <text message="events.title" route="fragment-events" component="h4"/>
             <text message="events.description"/>
         </sample>
         <sample>
-            <image src="icons/fragments/renderer.png" route="fragment-renderer"/>
+            <image src="icons/fragments/{themeId}/renderer.png" route="fragment-renderer"/>
             <text message="renderer.title" route="fragment-renderer" component="h4"/>
             <text message="renderer.description"/>
+        </sample>
+        <sample>
+            <image src="icons/fragments/{themeId}/facets.png" route="fragment-data-load-coordinator"/>
+            <text message="facets.title" route="fragment-data-load-coordinator" component="h4"/>
+            <text message="facets.description"/>
         </sample>
     </samples>
 </overview>

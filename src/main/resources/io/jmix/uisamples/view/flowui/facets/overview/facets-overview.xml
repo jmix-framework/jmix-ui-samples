@@ -5,24 +5,24 @@
     </header>
     <samples>
         <sample>
-            <image src="icons/facets/dataLoadCoordinator.png" route="data-load-coordinator"/>
+            <image src="icons/facets/{themeId}/dataLoadCoordinator.png" route="data-load-coordinator"/>
             <text message="dataLoadCoordinator.title" route="data-load-coordinator" component="h4"/>
             <text message="dataLoadCoordinator.description"/>
         </sample>
         <sample>
-            <image src="icons/facets/timer.png" route="timer-facet"/>
+            <image src="icons/facets/{themeId}/timer.png" route="timer-facet"/>
             <text message="timer.title" route="timer-facet" component="h4"/>
             <text message="timer.description"/>
         </sample>
         <sample>
-            <image src="icons/facets/urlQueryParameters.png" route="url-query-parameters"
+            <image src="icons/facets/{themeId}/urlQueryParameters.png" route="url-query-parameters"
                    queryParameters="genericFilterCondition=property:age_greater_30"/>
             <text message="urlQueryParameters.title" route="url-query-parameters"
                   queryParameters="genericFilterCondition=property:age_greater_30" component="h4"/>
             <text message="urlQueryParameters.description"/>
         </sample>
         <sample>
-            <image src="icons/facets/settings.png" route="settings-facet"/>
+            <image src="icons/facets/{themeId}/settings.png" route="settings-facet"/>
             <text message="settings.title" route="settings-facet" component="h4"/>
             <text message="settings.description"/>
         </sample>

@@ -1513,6 +1513,7 @@
         </menu>
 
         <menu id="ai-chat-root" url="ai-chat">
+            <overview id="ai-components" location="aichat/overview/ai-components-overview.xml"/>
             <menu id="ai-chat">
                 <item id="ai-chat-simple" page="aiChat" splitEnabled="true">
                     <otherFiles>

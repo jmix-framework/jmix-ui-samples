@@ -6,54 +6,59 @@
 
     <samples>
         <sample>
-            <image src="icons/layouts/vboxAndHbox.png" route="hbox-simple"/>
+            <image src="icons/layouts/{themeId}/vboxAndHbox.png" route="hbox-simple"/>
             <text message="vboxAndHbox.title" route="hbox-simple" component="h4"/>
             <text message="vboxAndHbox.description"/>
         </sample>
         <sample>
-            <image src="icons/layouts/formLayout.png" route="form-layout-simple"/>
+            <image src="icons/layouts/{themeId}/formLayout.png" route="form-layout-simple"/>
             <text message="formLayout.title" route="form-layout-simple" component="h4"/>
             <text message="formLayout.description"/>
         </sample>
         <sample>
-            <image src="icons/layouts/tabSheet.png" route="tabsheet-simple"/>
+            <image src="icons/layouts/{themeId}/tabSheet.png" route="tabsheet-simple"/>
             <text message="tabSheet.title" route="tabsheet-simple" component="h4"/>
             <text message="tabSheet.description"/>
         </sample>
         <sample>
-            <image src="icons/layouts/accordion.png" route="accordion-simple"/>
+            <image src="icons/layouts/{themeId}/accordion.png" route="accordion-simple"/>
             <text message="accordion.title" route="accordion-simple" component="h4"/>
             <text message="accordion.description"/>
         </sample>
         <sample>
-            <image src="icons/layouts/details.png" route="details-simple"/>
+            <image src="icons/layouts/{themeId}/details.png" route="details-simple"/>
             <text message="details.title" route="details-simple" component="h4"/>
             <text message="details.description"/>
         </sample>
         <sample>
-            <image src="icons/layouts/scroller.png" route="scroller"/>
+            <image src="icons/layouts/{themeId}/scroller.png" route="scroller"/>
             <text message="scroller.title" route="scroller" component="h4"/>
             <text message="scroller.description"/>
         </sample>
         <sample>
-            <image src="icons/layouts/split.png" route="split-simple"/>
+            <image src="icons/layouts/{themeId}/split.png" route="split-simple"/>
             <text message="split.title" route="split-simple" component="h4"/>
             <text message="split.description"/>
         </sample>
         <sample>
-            <image src="icons/layouts/card.png" route="card-simple"/>
+            <image src="icons/layouts/{themeId}/card.png" route="card-simple"/>
             <text message="card.title" route="card-simple" component="h4"/>
             <text message="card.description"/>
         </sample>
         <sample>
-            <image src="icons/layouts/gridLayout.png" route="grid-layout-simple"/>
+            <image src="icons/layouts/{themeId}/gridLayout.png" route="grid-layout-simple"/>
             <text message="gridLayout.title" route="grid-layout-simple" component="h4"/>
             <text message="gridLayout.description"/>
         </sample>
         <sample>
-            <image src="icons/layouts/sidePanelLayout.png" route="side-panel-layout-simple"/>
+            <image src="icons/layouts/{themeId}/sidePanelLayout.png" route="side-panel-layout-simple"/>
             <text message="sidePanelLayout.title" route="side-panel-layout-simple" component="h4"/>
             <text message="sidePanelLayout.description"/>
+        </sample>
+        <sample>
+            <image src="icons/layouts/{themeId}/stepper.png" route="stepper-simple"/>
+            <text message="stepper.title" route="stepper-simple" component="h4"/>
+            <text message="stepper.description"/>
         </sample>
     </samples>
 </overview>

@@ -84,12 +84,47 @@ Anything the sample *uses* that helps the reader belongs in an extra source tab.
 
 `{currentTheme}` resolves to the active theme's sample resources (see [`theming.md`](theming.md)).
 
-## 7. Update the section overview (only if needed)
+## 7. Update the section overview
 
-Overview pages (`…/<section>/overview/<section>-overview.xml`) are hand-curated — one `<tag>` per component family, not per variant.
+Each section `<menu>` with an `<overview>` child has a hand-curated page `…/<section>/overview/<section>-overview.xml`. Every menu family of the section must be reachable from it — through a card or a tag.
 
-- New **component family**: add a tag to the right card — `<tag text="<label>" route="<id-simple>" classNames="overview-tag-font overview-tag-<color>"/>` — matching the card's color.
-- Another **variant** of an existing family: usually leave the overview alone.
+Two card kinds:
+
+- **Sample card** — one sample: `<image>` + `<text component="h4">` + `<text>` description (kanban, pivot-table, group-data-grid, AI chat, layouts, dialogs, fragments, facets, custom components).
+- **Group card** — one menu group: `<image>` + `<text component="h4">` + `<tag>`s (components, charts, maps, calendar, cookbook).
+
+What a new sample needs:
+
+| Case | Overview change |
+|------|-----------------|
+| New sample/family in a sample-card section | New card |
+| New component family in a group-card section | Tag on the matching card |
+| New sample in a group whose samples are already listed one tag per sample (calendar, maps, cookbook, charts `data-items`…) | Tag on that card |
+| Another variant of a family that already has a tag or card | Nothing |
+
+Card rules:
+
+- The image `route`, the h4 `route` and the first tag's `route` point to the same sample (usually `<family>-simple`), with the same `queryParameters`.
+- Card texts use keys `<overview-id>-overview.<key>` in both `messages_en` and `messages_ru`. A tag label is `text` (the component's XML element name), or `messagePrefix="uisamples-menu-config" message="<id>"` to reuse the menu title.
+- A tag copies its card siblings' `classNames`: `overview-tag-font overview-tag-<colour>`.
+
+Colour order — a card's colour is fixed by its position: grey → blue → green → purple → red → yellow → orange, then again from grey (card 8 is grey). The card image background and the card's tag classes both use that colour.
+
+- Appending a card changes nothing else. Inserting one shifts every following card by one colour: regenerate their images and change their tag classes.
+- Where the card order mirrors the menu (kanban, pivot-table, group-data-grid, calendar), insert at the menu position.
+
+Card image — one per theme: `src="icons/<section>/{themeId}/<name>.png"`, files `icons/<section>/lumo/<name>.png` and `icons/<section>/aura/<name>.png`. `{themeId}` resolves to the current theme, and the overview reloads on a theme switch. Each file is a 612×320 PNG: `icons/backgrounds/<colour>.png` (one decor for every colour) with a light screenshot of the sample in that theme on `icons/backgrounds/panel.png`. One image per card — never reuse another card's image.
+
+Generate them with `.claude/skills/create-sample/overview-images/` (Node 22+, Google Chrome or `CHROME_PATH`, Pillow; the app must be running):
+
+1. Add an entry to `cards.json`: `image` (`<section>/<name>`), `route`, and as needed `width`/`height` (viewport), `selector` (element to capture, default the sample root), `clip` (`x`, `y`, `w`, `h`, `extendW`, `extendH` relative to it), `css` (injected before the shot — narrow the sample to zoom in, hide extras), `scrollbars` (`true` keeps scrollbars, hidden by default), `bleed` (content runs off the panel bottom), `actions` (`click`, `rightclick`, `hover`, `drag`, `text`, `key`, `js`) to bring the sample into a telling state.
+   Frame each card by hand: one focus (the feature the card is about), large scale (about 1–1.5× of CSS size), a state that shows the feature — an opened menu, a selection, completed steps, a raised event.
+   Optional modes: `keep` — themes whose files stay as they are (original drawings, theme-neutral charts and maps); `template` — `{"crop": [x, y, w], "panel": [x0, y0, x1, y1]}` puts the capture into the panel of the card's Lumo image, so Aura repeats the Lumo framing (`crop` in CSS px of the capture, height follows the panel); `floating` — `{"crop": [x, y, w, h], "rect": [x0, y0, x1, y1]}` a dialog on the background; `overlay` — `{"on": "<image>", "width": w, "at": [x, y]}` pastes this capture (e.g. a notification) on another card; `fill` — background colour of the panel.
+2. Run `python3 .claude/skills/create-sample/overview-images/overview_images.py --base http://localhost:8080/ui-samples --only <section>/<name>` — it captures both themes and writes both files; the colour comes from the card position.
+
+Entries marked `handmade` (the components cards, `layouts/vboxAndHbox`, `layouts/card`, `dialogsandnotifications/notifications`) are collages, which `overview_images.py` skips. Their Aura files are drawn by `handmade.py` from widget screenshots listed in `handmade.json` (the layout is code in `handmade.py`); the Lumo files are the original drawings.
+
+Check: `python3 .claude/skills/create-sample/check_overview.py --overview <overview-id>` (no `--overview` — all sections). It reports uncovered families, partially listed groups, broken routes, missing keys, tag classes, and per theme the image size and the colour order of images and tags.
 
 ## 8. Verify
 

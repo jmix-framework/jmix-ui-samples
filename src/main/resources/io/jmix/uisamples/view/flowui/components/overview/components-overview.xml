@@ -6,9 +6,9 @@
 
     <samples>
         <sample>
-            <image src="icons/components/interactionBackground.png" route="button-simple"/>
+            <image src="icons/components/{themeId}/interactionBackground.png" route="button-simple"/>
             <text message="interaction.title" route="button-simple" component="h4"/>
-            <tag text="button" route="button-simple" classNames="overview-tag-grey"/>
+            <tag text="button" route="button-simple" classNames="overview-tag-font overview-tag-grey"/>
             <tag text="dropdownButton" route="dropdown-button-simple" classNames="overview-tag-font overview-tag-grey"/>
             <tag text="switch" route="switch-simple" classNames="overview-tag-font overview-tag-grey"/>
             <tag text="checkbox" route="checkbox-simple" classNames="overview-tag-font overview-tag-grey"/>
@@ -19,7 +19,7 @@
             <tag text="tabs" route="tabs-simple" classNames="overview-tag-font overview-tag-grey"/>
         </sample>
         <sample>
-            <image src="icons/components/visualizationBackground.png" route="avatar"/>
+            <image src="icons/components/{themeId}/visualizationBackground.png" route="avatar"/>
             <text message="visualization.title" route="avatar" component="h4"/>
             <tag text="avatar" route="avatar" classNames="overview-tag-font overview-tag-blue"/>
             <tag text="badge" route="badge-simple" classNames="overview-tag-font overview-tag-blue"/>
@@ -29,11 +29,12 @@
             <tag text="html" route="html-component" classNames="overview-tag-font overview-tag-blue"/>
             <tag text="icon" route="icon-simple" classNames="overview-tag-font overview-tag-blue"/>
             <tag text="image" route="image-simple" classNames="overview-tag-font overview-tag-blue"/>
+            <tag text="markdown" route="markdown" classNames="overview-tag-font overview-tag-blue"/>
             <tag text="progressBar" route="progress-bar-simple" classNames="overview-tag-font overview-tag-blue"/>
             <tag text="svg" route="svg" classNames="overview-tag-font overview-tag-blue"/>
         </sample>
         <sample>
-            <image src="icons/components/inputFieldsBackground.png" route="text-field-simple"/>
+            <image src="icons/components/{themeId}/inputFieldsBackground.png" route="text-field-simple"/>
             <text message="inputFields.title" route="text-field-simple" component="h4"/>
             <tag text="textField" route="text-field-simple" classNames="overview-tag-font overview-tag-green"/>
             <tag text="emailField" route="email-field-simple" classNames="overview-tag-font overview-tag-green"/>
@@ -50,9 +51,13 @@
             <tag text="slider" route="slider-simple" classNames="overview-tag-font overview-tag-green"/>
             <tag text="rangeSlider" route="range-slider-simple" classNames="overview-tag-font overview-tag-green"/>
             <tag text="fileUploadField" route="file-upload-field" classNames="overview-tag-font overview-tag-green"/>
+            <tag text="fileStorageUploadField"
+                 route="file-storage-upload-field"
+                 classNames="overview-tag-font overview-tag-green"/>
+            <tag text="upload" route="upload" classNames="overview-tag-font overview-tag-green"/>
         </sample>
         <sample>
-            <image src="icons/components/comboBoxesBackground.png" route="entity-combobox-simple"/>
+            <image src="icons/components/{themeId}/comboBoxesBackground.png" route="entity-combobox-simple"/>
             <text message="comboBoxes.title" route="entity-combobox-simple" component="h4"/>
             <tag text="entityComboBox"
                  route="entity-combobox-simple"
@@ -64,7 +69,7 @@
             <tag text="select" route="select-simple" classNames="overview-tag-font overview-tag-purple"/>
         </sample>
         <sample>
-            <image src="icons/components/pickerFieldsBackground.png" route="entity-picker-simple"/>
+            <image src="icons/components/{themeId}/pickerFieldsBackground.png" route="entity-picker-simple"/>
             <text message="pickerFields.title" route="entity-picker-simple" component="h4"/>
             <tag text="entityPicker" route="entity-picker-simple" classNames="overview-tag-font overview-tag-red"/>
             <tag text="valuePicker" route="value-picker-simple" classNames="overview-tag-font overview-tag-red"/>
@@ -75,7 +80,7 @@
                  classNames="overview-tag-font overview-tag-red"/>
         </sample>
         <sample>
-            <image src="icons/components/listsAndTablesBackground.png" route="data-grid-simple"/>
+            <image src="icons/components/{themeId}/listsAndTablesBackground.png" route="data-grid-simple"/>
             <text message="listsAndTables.title" route="data-grid-simple" component="h4"/>
             <tag text="dataGrid" route="data-grid-simple" classNames="overview-tag-font overview-tag-yellow"/>
             <tag text="listBox" route="list-box-simple" classNames="overview-tag-font overview-tag-yellow"/>
@@ -83,7 +88,7 @@
             <tag text="twinColumn" route="twin-column-simple" classNames="overview-tag-font overview-tag-yellow"/>
         </sample>
         <sample>
-            <image src="icons/components/filteringAndPagingBackground.png" route="generic-filter-multiple-conditions"/>
+            <image src="icons/components/{themeId}/filteringAndPagingBackground.png" route="generic-filter-multiple-conditions"/>
             <text message="filteringAndPaging.title"
                   route="generic-filter-multiple-conditions" component="h4"/>
             <tag text="genericFilter"

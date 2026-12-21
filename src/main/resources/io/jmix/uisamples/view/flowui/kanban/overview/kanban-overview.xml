@@ -5,47 +5,47 @@
     </header>
     <samples>
         <sample>
-            <image src="icons/kanban/simple.png" route="kanban-simple"/>
+            <image src="icons/kanban/{themeId}/simple.png" route="kanban-simple"/>
             <text message="simple.title" route="kanban-simple" component="h4"/>
             <text message="simple.description"/>
         </sample>
         <sample>
-            <image src="icons/kanban/data.png" route="kanban-data"/>
+            <image src="icons/kanban/{themeId}/data.png" route="kanban-data"/>
             <text message="data.title" route="kanban-data" component="h4"/>
             <text message="data.description"/>
         </sample>
         <sample>
-            <image src="icons/kanban/dataSaving.png" route="kanban-data-saving"/>
+            <image src="icons/kanban/{themeId}/dataSaving.png" route="kanban-data-saving"/>
             <text message="data-saving.title" route="kanban-data-saving" component="h4"/>
             <text message="data-saving.description"/>
         </sample>
         <sample>
-            <image src="icons/kanban/taskOrder.png" route="kanban-task-order"/>
+            <image src="icons/kanban/{themeId}/taskOrder.png" route="kanban-task-order"/>
             <text message="task-order.title" route="kanban-task-order" component="h4"/>
             <text message="task-order.description"/>
         </sample>
         <sample>
-            <image src="icons/kanban/columnActions.png" route="kanban-column-actions"/>
+            <image src="icons/kanban/{themeId}/columnActions.png" route="kanban-column-actions"/>
             <text message="column-actions.title" route="kanban-column-actions" component="h4"/>
             <text message="column-actions.description"/>
         </sample>
         <sample>
-            <image src="icons/kanban/events.png" route="kanban-events"/>
+            <image src="icons/kanban/{themeId}/events.png" route="kanban-events"/>
             <text message="events.title" route="kanban-events" component="h4"/>
             <text message="events.description"/>
         </sample>
         <sample>
-            <image src="icons/kanban/hierarchicalColumns.png" route="kanban-hierarchical-columns"/>
+            <image src="icons/kanban/{themeId}/hierarchicalColumns.png" route="kanban-hierarchical-columns"/>
             <text message="hierarchical-columns.title" route="kanban-hierarchical-columns" component="h4"/>
             <text message="hierarchical-columns.description"/>
         </sample>
         <sample>
-            <image src="icons/kanban/columnsEnum.png" route="kanban-columns-enum"/>
+            <image src="icons/kanban/{themeId}/columnsEnum.png" route="kanban-columns-enum"/>
             <text message="columns-enum.title" route="kanban-columns-enum" component="h4"/>
             <text message="columns-enum.description"/>
         </sample>
         <sample>
-            <image src="icons/kanban/styling.png" route="kanban-styling"/>
+            <image src="icons/kanban/{themeId}/styling.png" route="kanban-styling"/>
             <text message="styling.title" route="kanban-styling" component="h4"/>
             <text message="styling.description"/>
         </sample>

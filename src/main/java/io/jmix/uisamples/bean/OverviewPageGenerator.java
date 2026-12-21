@@ -15,6 +15,7 @@ import io.jmix.core.Messages;
 import io.jmix.core.Resources;
 import io.jmix.core.common.xmlparsing.Dom4jTools;
 import io.jmix.flowui.UiComponents;
+import io.jmix.uisamples.util.UiSamplesHelper;
 import io.jmix.uisamples.view.sys.sampleview.SampleView;
 import org.apache.commons.lang3.StringUtils;
 import org.dom4j.Document;
@@ -27,17 +28,21 @@ import java.util.List;
 @org.springframework.stereotype.Component
 public class OverviewPageGenerator {
 
+    public static final String THEME_ID_PLACEHOLDER = "{themeId}";
+
     private final Dom4jTools dom4jTools;
     private final UiComponents uiComponents;
     private final Resources resources;
     private final Messages messages;
+    private final UiSamplesHelper uiSamplesHelper;
 
     public OverviewPageGenerator(Dom4jTools dom4jTools, UiComponents uiComponents, Resources resources,
-                                 Messages messages) {
+                                 Messages messages, UiSamplesHelper uiSamplesHelper) {
         this.dom4jTools = dom4jTools;
         this.uiComponents = uiComponents;
         this.resources = resources;
         this.messages = messages;
+        this.uiSamplesHelper = uiSamplesHelper;
     }
 
     public VerticalLayout generate(String messagesPrefix, String resourceName) {
@@ -145,7 +150,8 @@ public class OverviewPageGenerator {
 
     private Component createImage(Element imageElement) {
         Image image = uiComponents.create(Image.class);
-        image.setSrc(imageElement.attributeValue("src"));
+        image.setSrc(imageElement.attributeValue("src")
+                .replace(THEME_ID_PLACEHOLDER, uiSamplesHelper.getCurrentThemeId()));
         image.setWidthFull();
 
         String route = imageElement.attributeValue("route");

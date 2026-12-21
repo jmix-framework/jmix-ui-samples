@@ -6,7 +6,7 @@
 
     <samples>
         <sample>
-            <image src="icons/maps/base.png" route="geo-map-actions"/>
+            <image src="icons/maps/{themeId}/base.png" route="geo-map-actions"/>
             <text message="baseFeatures.title"
                   route="geo-map-actions" component="h4"/>
             <tag text="actions" route="geo-map-actions" classNames="overview-tag-font overview-tag-grey"/>
@@ -16,42 +16,42 @@
             <tag text="multiGeometries" route="geo-map-multi-geometries" classNames="overview-tag-font overview-tag-grey"/>
         </sample>
         <sample>
-            <image src="icons/maps/styling.png" route="geo-map-point-styling"/>
+            <image src="icons/maps/{themeId}/styling.png" route="geo-map-point-styling"/>
             <text message="styling.title"
                   route="geo-map-point-styling" component="h4"/>
-            <tag text="point" route="geo-map-point-styling" classNames="overview-tag-font overview-tag-grey"/>
-            <tag text="polygon" route="geo-map-polygon-styling" classNames="overview-tag-font overview-tag-grey"/>
-            <tag text="lineString" route="geo-map-line-string-styling" classNames="overview-tag-font overview-tag-grey"/>
-            <tag text="selectStyle" route="geo-map-select-style" classNames="overview-tag-font overview-tag-grey"/>
-            <tag text="selectStyleProvider" route="geo-map-select-style-provider" classNames="overview-tag-font overview-tag-grey"/>
-            <tag text="modifyStyle" route="geo-map-modify-style" classNames="overview-tag-font overview-tag-grey"/>
-            <tag text="modifyStyleProvider" route="geo-map-modify-style-provider" classNames="overview-tag-font overview-tag-grey"/>
+            <tag text="point" route="geo-map-point-styling" classNames="overview-tag-font overview-tag-blue"/>
+            <tag text="polygon" route="geo-map-polygon-styling" classNames="overview-tag-font overview-tag-blue"/>
+            <tag text="lineString" route="geo-map-line-string-styling" classNames="overview-tag-font overview-tag-blue"/>
+            <tag text="selectStyle" route="geo-map-select-style" classNames="overview-tag-font overview-tag-blue"/>
+            <tag text="selectStyleProvider" route="geo-map-select-style-provider" classNames="overview-tag-font overview-tag-blue"/>
+            <tag text="modifyStyle" route="geo-map-modify-style" classNames="overview-tag-font overview-tag-blue"/>
+            <tag text="modifyStyleProvider" route="geo-map-modify-style-provider" classNames="overview-tag-font overview-tag-blue"/>
         </sample>
         <sample>
-            <image src="icons/maps/generalization.png" route="geo-map-cluster"/>
+            <image src="icons/maps/{themeId}/generalization.png" route="geo-map-cluster"/>
             <text message="dataGeneralization.title"
                   route="geo-map-cluster" component="h4"/>
-            <tag text="cluster" route="geo-map-cluster" classNames="overview-tag-font overview-tag-grey"/>
-            <tag text="heatmap" route="geo-map-heatmap" classNames="overview-tag-font overview-tag-grey"/>
+            <tag text="cluster" route="geo-map-cluster" classNames="overview-tag-font overview-tag-green"/>
+            <tag text="heatmap" route="geo-map-heatmap" classNames="overview-tag-font overview-tag-green"/>
         </sample>
         <sample>
-            <image src="icons/maps/dataModification.png" route="geo-map-modify-mode"/>
+            <image src="icons/maps/{themeId}/dataModification.png" route="geo-map-modify-mode"/>
             <text message="dataModification.title"
                   route="geo-map-modify-mode" component="h4"/>
-            <tag text="select" route="geo-map-select-mode" classNames="overview-tag-font overview-tag-grey"/>
-            <tag text="drag" route="geo-map-drag-mode" classNames="overview-tag-font overview-tag-grey"/>
-            <tag text="modify" route="geo-map-modify-mode" classNames="overview-tag-font overview-tag-grey"/>
+            <tag text="modify" route="geo-map-modify-mode" classNames="overview-tag-font overview-tag-purple"/>
+            <tag text="select" route="geo-map-select-mode" classNames="overview-tag-font overview-tag-purple"/>
+            <tag text="drag" route="geo-map-drag-mode" classNames="overview-tag-font overview-tag-purple"/>
         </sample>
         <sample>
-            <image src="icons/maps/rasterSources.png" route="geo-map-static-image"/>
+            <image src="icons/maps/{themeId}/rasterSources.png" route="geo-map-static-image"/>
             <text message="rasterSources.title"
                   route="geo-map-static-image" component="h4"/>
-            <tag text="staticImage" route="geo-map-static-image" classNames="overview-tag-font overview-tag-grey"/>
+            <tag text="staticImage" route="geo-map-static-image" classNames="overview-tag-font overview-tag-red"/>
         </sample>
         <sample>
-            <image src="icons/maps/projection.png" route="geo-map-custom-projection"/>
-            <text message="projection.title" component="h4"/>
-            <tag text="customProjection" route="geo-map-custom-projection" classNames="overview-tag-font overview-tag-grey"/>
+            <image src="icons/maps/{themeId}/projection.png" route="geo-map-custom-projection"/>
+            <text message="projection.title" route="geo-map-custom-projection" component="h4"/>
+            <tag text="customProjection" route="geo-map-custom-projection" classNames="overview-tag-font overview-tag-yellow"/>
         </sample>
     </samples>
 </overview>

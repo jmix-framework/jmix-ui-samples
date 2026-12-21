@@ -14,6 +14,7 @@ The app ships two themes and switches between them at runtime (no reload). Defau
 Some component theme-variants differ between Lumo and Aura. Reconcile them inside the single sample with comment markers processed by [`UiSamplesHelper`](../src/main/java/io/jmix/uisamples/util/UiSamplesHelper.java) — never fork the sample.
 
 - `{currentTheme}` in a menu `<file name="…">` → resolves to `META-INF/resources/themes/<themeId>/samples`. Missing file ⇒ that source tab is silently skipped.
+- `{themeId}` in an overview `<image src="…">` → the theme id (`lumo`/`aura`); overview card images live in `icons/<section>/<themeId>/` (see [`adding-a-sample.md`](adding-a-sample.md), step 7).
 - `theme-only:<themeId>` … `theme-only:<themeId>:end` (in XML/Java comments) — content for one theme. In the **shown source** the foreign-theme block is stripped (`stripForDisplay`); in the **live demo** an XML element with an `id` inside a foreign-theme block is hidden, not removed (`findThemeHiddenComponentIds` + `SampleView.hideForeignThemeComponents`, run after `views.create`) — so `@ViewComponent` injections still succeed.
 - `sample-hide` / `sample-hide:start`…`sample-hide:end` — sample-app plumbing that runs at runtime but must never appear in the shown source (e.g. a `themeManager.getCurrentTheme()` guard).
 

@@ -6,32 +6,32 @@
 
     <samples>
         <sample>
-            <image src="icons/dialogsandnotifications/messageDialog.png" route="message-dialog"/>
+            <image src="icons/dialogsandnotifications/{themeId}/messageDialog.png" route="message-dialog"/>
             <text message="messageDialog.title" route="message-dialog" component="h4"/>
             <text message="messageDialog.description"/>
         </sample>
         <sample>
-            <image src="icons/dialogsandnotifications/optionDialog.png" route="option-dialog"/>
+            <image src="icons/dialogsandnotifications/{themeId}/optionDialog.png" route="option-dialog"/>
             <text message="optionDialog.title" route="option-dialog" component="h4"/>
             <text message="optionDialog.description"/>
         </sample>
         <sample>
-            <image src="icons/dialogsandnotifications/inputDialog.png" route="input-dialog"/>
+            <image src="icons/dialogsandnotifications/{themeId}/inputDialog.png" route="input-dialog"/>
             <text message="inputDialog.title" route="input-dialog" component="h4"/>
             <text message="inputDialog.description"/>
         </sample>
         <sample>
-            <image src="icons/dialogsandnotifications/backgroundTaskDialog.png" route="background-task-dialog"/>
+            <image src="icons/dialogsandnotifications/{themeId}/backgroundTaskDialog.png" route="background-task-dialog"/>
             <text message="backgroundTaskDialog.title" route="background-task-dialog" component="h4"/>
             <text message="backgroundTaskDialog.description"/>
         </sample>
         <sample>
-            <image src="icons/dialogsandnotifications/sideDialog.png" route="side-dialog"/>
+            <image src="icons/dialogsandnotifications/{themeId}/sideDialog.png" route="side-dialog"/>
             <text message="sideDialog.title" route="side-dialog" component="h4"/>
             <text message="sideDialog.description"/>
         </sample>
         <sample>
-            <image src="icons/dialogsandnotifications/notifications.png" route="notification-simple"/>
+            <image src="icons/dialogsandnotifications/{themeId}/notifications.png" route="notification-simple"/>
             <text message="notifications.title" route="notification-simple" component="h4"/>
             <text message="notifications.description"/>
         </sample>

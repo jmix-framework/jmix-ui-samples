@@ -6,36 +6,36 @@
 
     <samples>
         <sample>
-            <image src="icons/customcomponents/compositeComponent.png" route="composite-component"/>
+            <image src="icons/customcomponents/{themeId}/compositeComponent.png" route="composite-component"/>
             <text message="compositeComponent.title" route="composite-component" component="h4"/>
             <text message="compositeComponent.description"/>
         </sample>
         <sample>
-            <image src="icons/customcomponents/jsLibrary.png" route="custom-component-js-library"/>
+            <image src="icons/customcomponents/{themeId}/jsLibrary.png" route="custom-component-js-library"/>
             <text message="jsLibrary.title"
                   route="custom-component-js-library" component="h4"/>
             <text message="jsLibrary.description"/>
         </sample>
         <sample>
-            <image src="icons/customcomponents/chartsAddon.png" route="charts-addon"/>
+            <image src="icons/customcomponents/{themeId}/chartsAddon.png" route="charts-addon"/>
             <text message="chartsAddon.title"
                   route="charts-addon" component="h4"/>
             <text message="chartsAddon.description"/>
         </sample>
         <sample>
-            <image src="icons/customcomponents/componentFromScratch.png" route="custom-component-from-scratch"/>
+            <image src="icons/customcomponents/{themeId}/componentFromScratch.png" route="custom-component-from-scratch"/>
             <text message="componentFromScratch.title"
                   route="custom-component-from-scratch" component="h4"/>
             <text message="componentFromScratch.description"/>
         </sample>
         <sample>
-            <image src="icons/customcomponents/nativeSelect.png" route="native-select-simple"/>
+            <image src="icons/customcomponents/{themeId}/nativeSelect.png" route="native-select-simple"/>
             <text message="nativeSelect.title"
                   route="native-select-simple" component="h4"/>
             <text message="nativeSelect.description"/>
         </sample>
         <sample>
-            <image src="icons/customcomponents/genericComponentXml.png" route="generic-component-xml"/>
+            <image src="icons/customcomponents/{themeId}/genericComponentXml.png" route="generic-component-xml"/>
             <text message="genericComponentXml.title"
                   route="generic-component-xml" component="h4"/>
             <text message="genericComponentXml.description"/>

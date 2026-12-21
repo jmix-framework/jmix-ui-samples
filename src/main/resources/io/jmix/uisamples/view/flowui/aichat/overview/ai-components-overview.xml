@@ -1,0 +1,28 @@
+<overview xmlns="io/jmix/uisamples/view/overview-page.xsd">
+    <header>
+        <text message="title" component="h2"/>
+        <text message="description"/>
+    </header>
+    <samples>
+        <sample>
+            <image src="icons/aichat/{themeId}/aiChat.png" route="ai-chat-simple"/>
+            <text message="aiChat.title" route="ai-chat-simple" component="h4"/>
+            <text message="aiChat.description"/>
+        </sample>
+        <sample>
+            <image src="icons/aichat/{themeId}/aiMessageList.png" route="ai-message-list-simple"/>
+            <text message="aiMessageList.title" route="ai-message-list-simple" component="h4"/>
+            <text message="aiMessageList.description"/>
+        </sample>
+        <sample>
+            <image src="icons/aichat/{themeId}/aiMessageInput.png" route="ai-message-input-simple"/>
+            <text message="aiMessageInput.title" route="ai-message-input-simple" component="h4"/>
+            <text message="aiMessageInput.description"/>
+        </sample>
+        <sample>
+            <image src="icons/aichat/{themeId}/aiCodeBlock.png" route="ai-code-block-simple"/>
+            <text message="aiCodeBlock.title" route="ai-code-block-simple" component="h4"/>
+            <text message="aiCodeBlock.description"/>
+        </sample>
+    </samples>
+</overview>

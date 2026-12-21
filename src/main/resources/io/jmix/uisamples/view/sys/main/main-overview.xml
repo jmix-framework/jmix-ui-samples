@@ -57,6 +57,16 @@
             <text message="pivotTable.description"/>
         </sample>
         <sample>
+            <image src="icons/main/groupDataGrid.png" route="group-data-grid"/>
+            <text message="groupDataGrid.title" route="group-data-grid" component="h4"/>
+            <text message="groupDataGrid.description"/>
+        </sample>
+        <sample>
+            <image src="icons/main/aiChat.png" route="ai-components"/>
+            <text message="aiChat.title" route="ai-components" component="h4"/>
+            <text message="aiChat.description"/>
+        </sample>
+        <sample>
             <image src="icons/main/customComponents.png" route="custom-component"/>
             <text message="customComponents.title" route="custom-component" component="h4"/>
             <text message="customComponents.description"/>
