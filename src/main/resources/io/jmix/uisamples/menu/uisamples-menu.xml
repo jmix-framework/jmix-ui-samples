@@ -857,6 +857,7 @@
                     <file name="io/jmix/uisamples/component/lazycomponent/LazyComponent.java"/>
                 </otherFiles>
             </item>
+            <item id="tabsheet-prefix-suffix" page="tabSheet" anchor="prefix-suffix" isNew="true"/>
             <item id="tabsheet-theme-variant" page="tabSheet"/>
         </menu>
     </menu>
