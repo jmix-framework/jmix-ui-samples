@@ -1,0 +1,32 @@
+<view xmlns="http://jmix.io/schema/flowui/view">
+    <layout>
+        <!-- tag::prefix-suffix[] sample-hide -->
+        <tabSheet id="tabSheet" width="100%">
+            <prefix>
+                <dropdownButton id="tabActionsButton"
+                                icon="ELLIPSIS_DOTS_V"
+                                themeNames="tertiary icon"
+                                dropdownIndicatorVisible="false"
+                                title="Tab actions">
+                    <items>
+                        <textItem id="closeOtherTabsItem" text="Close other tabs"/>
+                        <textItem id="closeAllTabsItem" text="Close all tabs"/>
+                    </items>
+                </dropdownButton>
+            </prefix>
+            <suffix>
+                <button id="addTabButton" icon="PLUS" themeNames="tertiary" title="Add tab"/>
+            </suffix>
+            <tab id="homeTab" label="Home">
+                <span text="Home tab content. This tab always stays open."/>
+            </tab>
+            <tab id="tab1" label="Tab 1">
+                <span text="Tab 1 content"/>
+            </tab>
+            <tab id="tab2" label="Tab 2">
+                <span text="Tab 2 content"/>
+            </tab>
+        </tabSheet>
+        <!-- end::prefix-suffix[] sample-hide -->
+    </layout>
+</view>
