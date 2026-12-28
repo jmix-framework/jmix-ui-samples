@@ -630,6 +630,7 @@
                     <file name="io/jmix/uisamples/entity/Customer.java"/>
                 </otherFiles>
             </item>
+            <item id="switch-theme-variant" page="switch" isNew="true"/>
         </menu>
         <menu id="tabs">
             <item id="tabs-simple" page="tabs"/>

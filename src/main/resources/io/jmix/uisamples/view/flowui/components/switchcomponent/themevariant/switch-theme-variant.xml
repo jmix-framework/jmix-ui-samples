@@ -1,0 +1,7 @@
+<view xmlns="http://jmix.io/schema/flowui/view">
+    <layout>
+        <checkboxGroup id="switchThemesCheckboxGroup" label="msg://switchThemesCheckboxGroup.label"
+                       themeNames="horizontal"/>
+        <switch id="notificationsSwitch" label="msg://notificationsSwitch.label"/>
+    </layout>
+</view>
