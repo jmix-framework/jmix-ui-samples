@@ -983,14 +983,43 @@
             </otherFiles>
         </item>
         <item id="timer-facet" page="timer"/>
-        <item id="url-query-parameters" page="urlQueryParameters" splitEnabled="true">
-            <otherFiles>
-                <file name="io/jmix/uisamples/entity/Customer.java"/>
-            </otherFiles>
-            <urlQueryParameters>
-                <parameter name="genericFilter_genericFilterCondition" value="property:age_greater_30"/>
-            </urlQueryParameters>
-        </item>
+        <menu id="url-query-parameters-facet">
+            <item id="url-query-parameters" page="urlQueryParameters" splitEnabled="true">
+                <otherFiles>
+                    <file name="io/jmix/uisamples/entity/Customer.java"/>
+                </otherFiles>
+                <urlQueryParameters>
+                    <parameter name="genericFilter_genericFilterCondition" value="property:age_greater_30"/>
+                </urlQueryParameters>
+            </item>
+            <item id="url-query-parameters-fields" isNew="true" page="urlQueryParameters" splitEnabled="true">
+                <otherFiles>
+                    <file name="io/jmix/uisamples/entity/Customer.java"/>
+                    <file name="io/jmix/uisamples/entity/CustomerGrade.java"/>
+                </otherFiles>
+                <urlQueryParameters>
+                    <parameter name="grade" value="STANDARD"/>
+                    <parameter name="minAge" value="30"/>
+                </urlQueryParameters>
+            </item>
+            <item id="url-query-parameters-tabs" isNew="true" page="urlQueryParameters" splitEnabled="true"
+                  splitterPosition="50">
+                <otherFiles>
+                    <file name="io/jmix/uisamples/entity/Customer.java"/>
+                    <file name="io/jmix/uisamples/entity/CustomerGrade.java"/>
+                    <file name="io/jmix/uisamples/entity/Product.java"/>
+                </otherFiles>
+            </item>
+            <item id="url-query-parameters-custom-value" isNew="true" page="urlQueryParameters" splitEnabled="true">
+                <otherFiles>
+                    <file name="io/jmix/uisamples/entity/Customer.java"/>
+                    <file name="io/jmix/uisamples/entity/CustomerGrade.java"/>
+                </otherFiles>
+                <urlQueryParameters>
+                    <parameter name="grades" value="PREMIUM,HIGH"/>
+                </urlQueryParameters>
+            </item>
+        </menu>
         <item id="settings-facet" page="settings" splitEnabled="true">
             <otherFiles>
                 <file name="io/jmix/uisamples/entity/Customer.java"/>

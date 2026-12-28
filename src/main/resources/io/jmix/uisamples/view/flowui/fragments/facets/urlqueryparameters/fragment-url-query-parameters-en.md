@@ -11,7 +11,9 @@ Supported components:
 - `pagination`
 - `propertyFilter`
 - `genericFilter`
-- `dataGridHeaderFilter`
+- `dataGridFilter`
+- `tabSheet`, `tabs`
+- input fields (the `field` element)
 
 In this sample, when opening the view, the age filter condition was automatically applied from the URL. You can use
 pagination and see that new parameters have been added to the URL. After reloading the page, the state of these

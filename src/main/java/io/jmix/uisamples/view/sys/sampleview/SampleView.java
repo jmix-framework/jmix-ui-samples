@@ -53,6 +53,7 @@ import io.jmix.flowui.component.layout.ViewLayout;
 import io.jmix.flowui.component.scroller.JmixScroller;
 import io.jmix.flowui.component.splitlayout.JmixSplitLayout;
 import io.jmix.flowui.component.tabsheet.JmixTabSheet;
+import io.jmix.flowui.facet.UrlQueryParametersFacet;
 import io.jmix.flowui.kit.component.button.JmixButton;
 import io.jmix.flowui.kit.component.codeeditor.CodeEditorMode;
 import io.jmix.flowui.theme.StyleUtility;
@@ -134,6 +135,11 @@ public class SampleView extends StandardView {
     protected UiSamplesMenuItem menuItem;
     protected Set<CodeEditor> codeEditors = new HashSet<>();
     protected Registration themeChangedRegistration;
+    /**
+     * Query parameters changed by the sample and not written to the URL yet.
+     */
+    @Nullable
+    protected QueryParameters sampleQueryParameters;
 
     @Override
     public void beforeEnter(BeforeEnterEvent event) {
@@ -150,6 +156,7 @@ public class SampleView extends StandardView {
 
         if (sampleView != null) {
             sampleView.beforeEnter(event);
+            addSampleQueryParametersChangeListeners(sampleView);
         }
     }
 
@@ -234,6 +241,45 @@ public class SampleView extends StandardView {
             updateLayout(sampleView);
             updateTabs();
         }
+    }
+
+    /**
+     * Writes the query parameters changed by the sample to the URL. {@link UrlQueryParametersFacet} does it
+     * on its own only if its view is the current one, but the current view is always this one, and the sample
+     * view is nested in it.
+     */
+    protected void addSampleQueryParametersChangeListeners(StandardView sampleView) {
+        UrlQueryParametersFacet facet = ViewControllerUtils.getViewFacet(sampleView, UrlQueryParametersFacet.class);
+        if (facet == null) {
+            return;
+        }
+
+        for (UrlQueryParametersFacet.Binder binder : facet.getBinders()) {
+            binder.addUrlQueryParametersChangeListener(event ->
+                    onSampleQueryParametersChange(sampleView, event.getQueryParameters()));
+        }
+    }
+
+    protected void onSampleQueryParametersChange(StandardView sampleView, QueryParameters changedParameters) {
+        if (sampleQueryParameters != null) {
+            // The current URL is already requested, all changes will be written together
+            sampleQueryParameters = routeSupport.mergeQueryParameters(sampleQueryParameters, changedParameters);
+            return;
+        }
+
+        sampleQueryParameters = changedParameters;
+
+        UI ui = UI.getCurrent();
+        routeSupport.fetchCurrentLocation(ui, location -> {
+            QueryParameters queryParameters =
+                    routeSupport.mergeQueryParameters(location.getQueryParameters(), sampleQueryParameters);
+            sampleQueryParameters = null;
+
+            // Another sample can be opened by this time
+            if (sampleView == this.sampleView && isAttached()) {
+                routeSupport.setLocation(ui, new Location(location.getPath(), queryParameters));
+            }
+        });
     }
 
     /**

@@ -16,9 +16,9 @@
         </sample>
         <sample>
             <image src="icons/facets/{themeId}/urlQueryParameters.png" route="url-query-parameters"
-                   queryParameters="genericFilterCondition=property:age_greater_30"/>
+                   queryParameters="genericFilter_genericFilterCondition=property:age_greater_30"/>
             <text message="urlQueryParameters.title" route="url-query-parameters"
-                  queryParameters="genericFilterCondition=property:age_greater_30" component="h4"/>
+                  queryParameters="genericFilter_genericFilterCondition=property:age_greater_30" component="h4"/>
             <text message="urlQueryParameters.description"/>
         </sample>
         <sample>

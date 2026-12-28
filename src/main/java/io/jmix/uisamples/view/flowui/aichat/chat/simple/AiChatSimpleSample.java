@@ -1,6 +1,6 @@
 package io.jmix.uisamples.view.flowui.aichat.chat.simple;
 
-import com.vaadin.flow.component.ai.provider.LLMProvider;
+import com.vaadin.flow.component.ai.provider.LlmProvider;
 import io.jmix.flowui.view.Install;
 import io.jmix.flowui.view.StandardView;
 import io.jmix.flowui.view.ViewController;
@@ -17,7 +17,7 @@ public class AiChatSimpleSample extends StandardView {
     private ChatClient chatClient;
 
     @Install(to = "chat", subject = "llmProvider")
-    private Flux<String> llmProvider(final LLMProvider.LLMRequest request) {
+    private Flux<String> llmProvider(final LlmProvider.LlmRequest request) {
         return chatClient.prompt()
                 .user(request.userMessage())
                 .stream()

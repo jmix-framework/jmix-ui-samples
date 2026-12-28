@@ -1,6 +1,6 @@
 package io.jmix.uisamples.view.flowui.aichat.chat.themevariant;
 
-import com.vaadin.flow.component.ai.provider.LLMProvider;
+import com.vaadin.flow.component.ai.provider.LlmProvider;
 import io.jmix.aichat.component.chat.AiChat;
 import io.jmix.aichat.component.chat.AiChatVariant;
 import io.jmix.aichat.data.SimpleAiChatMessage;
@@ -30,7 +30,7 @@ public class AiChatThemeVariantSample extends StandardView {
     private ChatClient chatClient;
 
     @Install(to = "chat", subject = "llmProvider")
-    private Flux<String> llmProvider(final LLMProvider.LLMRequest request) {
+    private Flux<String> llmProvider(final LlmProvider.LlmRequest request) {
         return chatClient.prompt()
                 .user(request.userMessage())
                 .stream()

@@ -1,7 +1,7 @@
 package io.jmix.uisamples.view.flowui.aichat.chat.generation;
 
 import com.vaadin.flow.component.ClickEvent;
-import com.vaadin.flow.component.ai.provider.LLMProvider;
+import com.vaadin.flow.component.ai.provider.LlmProvider;
 import com.vaadin.flow.component.html.Span;
 import com.vaadin.flow.component.notification.Notification;
 import io.jmix.aichat.component.chat.AiChat;
@@ -41,7 +41,7 @@ public class AiChatGenerationSample extends StandardView {
     private Notifications notifications;
 
     @Install(to = "chat", subject = "llmProvider")
-    private Flux<String> llmProvider(final LLMProvider.LLMRequest request) {
+    private Flux<String> llmProvider(final LlmProvider.LlmRequest request) {
         return chatClient.prompt()
                 .user(request.userMessage())
                 .stream()

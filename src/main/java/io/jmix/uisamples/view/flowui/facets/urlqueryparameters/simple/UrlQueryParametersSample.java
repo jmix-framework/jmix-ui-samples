@@ -1,4 +1,4 @@
-package io.jmix.uisamples.view.flowui.facets.urlqueryparameters;
+package io.jmix.uisamples.view.flowui.facets.urlqueryparameters.simple;
 
 import io.jmix.flowui.view.StandardView;
 import io.jmix.flowui.view.ViewController;

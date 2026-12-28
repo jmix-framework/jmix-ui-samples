@@ -1,9 +1,8 @@
 package io.jmix.uisamples.view.flowui.components.switchcomponent.simple;
 
-import com.vaadin.flow.component.AbstractField.ComponentValueChangeEvent;
+import com.vaadin.flow.component.HasValue.ValueChangeEvent;
 import io.jmix.flowui.Notifications;
 import io.jmix.flowui.component.checkbox.Switch;
-import io.jmix.flowui.kit.component.checkbox.JmixSwitch;
 import io.jmix.flowui.view.*;
 import org.springframework.beans.factory.annotation.Autowired;
 
@@ -23,7 +22,7 @@ public class SwitchSimpleSample extends StandardView {
         carField.addValueChangeListener(this::carFieldValueChangeListener);
     }
 
-    private void carFieldValueChangeListener(ComponentValueChangeEvent<JmixSwitch, Boolean> changeEvent) {
+    private void carFieldValueChangeListener(ValueChangeEvent<Boolean> changeEvent) {
         notifications.show(Boolean.TRUE.equals(changeEvent.getValue())
                 ? "I have a car"
                 : "I don't have a car");

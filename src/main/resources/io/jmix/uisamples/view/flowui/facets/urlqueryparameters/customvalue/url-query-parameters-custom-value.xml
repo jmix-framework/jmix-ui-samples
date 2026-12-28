@@ -1,0 +1,41 @@
+<view xmlns="http://jmix.io/schema/flowui/view"
+      xmlns:c="http://jmix.io/schema/flowui/jpql-condition">
+    <data readOnly="true">
+        <collection id="customersDc"
+                    class="io.jmix.uisamples.entity.Customer"
+                    fetchPlan="_local">
+            <loader id="customersDl">
+                <query>
+                    <![CDATA[select e from Customer e order by e.name, e.lastName]]>
+                    <condition>
+                        <c:jpql>
+                            <c:where>e.grade in :component_gradesComboBox</c:where>
+                        </c:jpql>
+                    </condition>
+                </query>
+            </loader>
+        </collection>
+    </data>
+    <facets>
+        <urlQueryParameters id="urlQueryParameters">
+            <field id="gradesBinder" component="gradesComboBox" param="grades"/>
+        </urlQueryParameters>
+        <dataLoadCoordinator auto="true"/>
+    </facets>
+    <layout>
+        <multiSelectComboBox id="gradesComboBox" label="msg://gradesComboBox.label" width="25em"
+                             clearButtonVisible="true"
+                             itemsEnum="io.jmix.uisamples.entity.CustomerGrade"/>
+        <dataGrid id="customersDataGrid"
+                  width="100%"
+                  minHeight="15em"
+                  dataContainer="customersDc">
+            <columns>
+                <column property="name"/>
+                <column property="lastName"/>
+                <column property="grade"/>
+                <column property="age"/>
+            </columns>
+        </dataGrid>
+    </layout>
+</view>

@@ -1,0 +1,70 @@
+<view xmlns="http://jmix.io/schema/flowui/view"
+      xmlns:c="http://jmix.io/schema/flowui/jpql-condition">
+    <data readOnly="true">
+        <collection id="customersDc"
+                    class="io.jmix.uisamples.entity.Customer"
+                    fetchPlan="_local">
+            <loader id="customersDl">
+                <query>
+                    <![CDATA[select e from Customer e order by e.name, e.lastName]]>
+                    <condition>
+                        <c:jpql>
+                            <c:where>e.grade = :grade</c:where>
+                        </c:jpql>
+                    </condition>
+                </query>
+            </loader>
+        </collection>
+        <collection id="productsDc"
+                    class="io.jmix.uisamples.entity.Product"
+                    fetchPlan="_local">
+            <loader id="productsDl">
+                <query>
+                    <![CDATA[select e from Product e order by e.name]]>
+                </query>
+            </loader>
+        </collection>
+    </data>
+    <facets>
+        <urlQueryParameters>
+            <tabSheet component="sectionTabSheet" param="section"/>
+            <tabs component="gradeTabs" param="grade"/>
+        </urlQueryParameters>
+        <dataLoadCoordinator auto="true"/>
+    </facets>
+    <layout>
+        <tabSheet id="sectionTabSheet" width="100%" height="100%">
+            <tab id="customers" label="msg://customers.label">
+                <vbox padding="false">
+                    <tabs id="gradeTabs" width="100%">
+                        <tab id="all" label="msg://all.label"/>
+                        <tab id="premium" label="msg://io.jmix.uisamples.entity/CustomerGrade.PREMIUM"/>
+                        <tab id="high" label="msg://io.jmix.uisamples.entity/CustomerGrade.HIGH"/>
+                        <tab id="standard" label="msg://io.jmix.uisamples.entity/CustomerGrade.STANDARD"/>
+                    </tabs>
+                    <dataGrid id="customersDataGrid"
+                              width="100%"
+                              height="100%"
+                              dataContainer="customersDc">
+                        <columns>
+                            <column property="name"/>
+                            <column property="lastName"/>
+                            <column property="grade"/>
+                        </columns>
+                    </dataGrid>
+                </vbox>
+            </tab>
+            <tab id="products" label="msg://products.label" lazy="true">
+                <dataGrid id="productsDataGrid"
+                          width="100%"
+                          height="100%"
+                          dataContainer="productsDc">
+                    <columns>
+                        <column property="name"/>
+                        <column property="price"/>
+                    </columns>
+                </dataGrid>
+            </tab>
+        </tabSheet>
+    </layout>
+</view>

@@ -1,0 +1,54 @@
+<view xmlns="http://jmix.io/schema/flowui/view"
+      xmlns:c="http://jmix.io/schema/flowui/jpql-condition">
+    <data readOnly="true">
+        <collection id="customersDc"
+                    class="io.jmix.uisamples.entity.Customer"
+                    fetchPlan="_local">
+            <loader id="customersDl">
+                <query>
+                    <![CDATA[select e from Customer e order by e.name, e.lastName]]>
+                    <condition>
+                        <and>
+                            <c:jpql>
+                                <c:where>e.name like :component_nameField</c:where>
+                            </c:jpql>
+                            <c:jpql>
+                                <c:where>e.grade = :component_gradeComboBox</c:where>
+                            </c:jpql>
+                            <c:jpql>
+                                <c:where>e.age &gt;= :component_minAgeField</c:where>
+                            </c:jpql>
+                        </and>
+                    </condition>
+                </query>
+            </loader>
+        </collection>
+    </data>
+    <facets>
+        <urlQueryParameters>
+            <field component="nameField" param="name"/>
+            <field component="gradeComboBox" param="grade"/>
+            <field component="minAgeField" param="minAge"/>
+        </urlQueryParameters>
+        <dataLoadCoordinator auto="true"/>
+    </facets>
+    <layout>
+        <hbox wrap="true">
+            <textField id="nameField" label="msg://nameField.label" clearButtonVisible="true"/>
+            <comboBox id="gradeComboBox" label="msg://gradeComboBox.label" clearButtonVisible="true"
+                      itemsEnum="io.jmix.uisamples.entity.CustomerGrade"/>
+            <integerField id="minAgeField" label="msg://minAgeField.label" clearButtonVisible="true"/>
+        </hbox>
+        <dataGrid id="customersDataGrid"
+                  width="100%"
+                  minHeight="15em"
+                  dataContainer="customersDc">
+            <columns>
+                <column property="name"/>
+                <column property="lastName"/>
+                <column property="grade"/>
+                <column property="age"/>
+            </columns>
+        </dataGrid>
+    </layout>
+</view>
