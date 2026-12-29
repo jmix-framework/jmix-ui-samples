@@ -1,0 +1,14 @@
+<view xmlns="http://jmix.io/schema/flowui/view">
+    <actions>
+        <action id="cancelAction" text="msg://cancelAction.text"/>
+    </actions>
+    <layout>
+        <button id="openButton" text="msg://openButton.text"/>
+        <loginOverlay id="loginOverlay" forgotPasswordButtonVisible="false">
+            <header title="msg://header.title" description="msg://header.description"/>
+            <footer>
+                <button id="cancelButton" action="cancelAction" width="100%"/>
+            </footer>
+        </loginOverlay>
+    </layout>
+</view>

@@ -453,6 +453,33 @@
                 </otherFiles>
             </item>
         </menu>
+        <menu id="login-form" isNew="true">
+            <item id="login-form-simple" page="loginForm" anchor="basics" splitEnabled="true"
+                  splitterPosition="60">
+                <otherFiles>
+                    <file name="{currentTheme}/components/login-form.css"/>
+                </otherFiles>
+            </item>
+            <item id="login-form-labels" page="loginForm" anchor="labels-messages" splitEnabled="true"
+                  splitterPosition="60">
+                <otherFiles>
+                    <file name="{currentTheme}/components/login-form.css"/>
+                </otherFiles>
+            </item>
+            <item id="login-form-options" page="loginForm" anchor="remember-me" splitEnabled="true"
+                  splitterPosition="60">
+                <otherFiles>
+                    <file name="{currentTheme}/components/login-form.css"/>
+                </otherFiles>
+            </item>
+            <item id="login-form-error-handling" page="loginForm" anchor="_authentication_error_handling" splitEnabled="true"
+                  splitterPosition="60">
+                <otherFiles>
+                    <file name="{currentTheme}/components/login-form.css"/>
+                </otherFiles>
+            </item>
+        </menu>
+        <item id="login-overlay" isNew="true"/>
         <menu id="markdown-components">
             <item id="markdown" page="markdown" splitEnabled="true"/>
             <item id="markdown-editor-simple" page="markdownEditor" splitEnabled="true"/>

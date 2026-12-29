@@ -41,6 +41,8 @@
             <tag text="emailField" route="email-field-simple" classNames="overview-tag-font overview-tag-green"/>
             <tag text="textArea" route="text-area-simple" classNames="overview-tag-font overview-tag-green"/>
             <tag text="passwordField" route="password-field-simple" classNames="overview-tag-font overview-tag-green"/>
+            <tag text="loginForm" route="login-form-simple" classNames="overview-tag-font overview-tag-green"/>
+            <tag text="loginOverlay" route="login-overlay" classNames="overview-tag-font overview-tag-green"/>
             <tag text="codeEditor" route="code-editor-simple" classNames="overview-tag-font overview-tag-green"/>
             <tag text="richTextEditor" route="rich-text-editor-simple" classNames="overview-tag-font overview-tag-green"/>
             <tag text="markdownEditor" route="markdown-editor-simple" classNames="overview-tag-font overview-tag-green"/>

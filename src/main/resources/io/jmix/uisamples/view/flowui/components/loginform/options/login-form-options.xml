@@ -1,0 +1,10 @@
+<view xmlns="http://jmix.io/schema/flowui/view">
+    <layout>
+        <loginForm id="login"
+                   classNames="login-form-frame"
+                   alignSelf="CENTER"
+                   rememberMeVisible="true"
+                   localesVisible="true"
+                   forgotPasswordButtonVisible="true"/>
+    </layout>
+</view>

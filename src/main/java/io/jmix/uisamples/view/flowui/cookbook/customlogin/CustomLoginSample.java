@@ -22,6 +22,11 @@ public class CustomLoginSample extends StandardView {
     protected void onInit(final InitEvent event) {
         login.setUsername("user");
         login.setPassword("user");
+        // sample-hide:start
+
+        login.getElement().addPropertyChangeListener("disabled", "login", changeEvent -> {
+        });
+        // sample-hide:end
     }
 
     @Subscribe("login")

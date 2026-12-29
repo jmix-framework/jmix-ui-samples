@@ -1,0 +1,19 @@
+<view xmlns="http://jmix.io/schema/flowui/view">
+    <layout>
+        <loginForm id="login"
+                   classNames="login-form-frame"
+                   alignSelf="CENTER">
+            <form title="msg://form.title"
+                  username="msg://form.username"
+                  password="msg://form.password"
+                  rememberMe="msg://form.rememberMe"
+                  submit="msg://form.submit"
+                  forgotPassword="msg://form.forgotPassword"/>
+            <errorMessage title="msg://errorMessage.title"
+                          message="msg://errorMessage.message"
+                          username="msg://errorMessage.username"
+                          password="msg://errorMessage.password"/>
+            <additionalInformation message="msg://additionalInformation.message"/>
+        </loginForm>
+    </layout>
+</view>

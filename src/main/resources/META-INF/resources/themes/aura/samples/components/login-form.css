@@ -1,0 +1,7 @@
+.login-form-frame {
+    flex-shrink: 0;
+    border: 1px solid var(--vaadin-border-color);
+    border-radius: var(--vaadin-radius-l);
+    background: var(--vaadin-background-color);
+    overflow: hidden;
+}
