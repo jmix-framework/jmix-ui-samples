@@ -1,0 +1,26 @@
+<view xmlns="http://jmix.io/schema/flowui/view">
+    <actions>
+        <action id="aboutAction" text="msg://aboutAction.text" icon="INFO_CIRCLE"/>
+    </actions>
+    <layout>
+        <userMenu id="userMenu">
+            <items>
+                <actionItem id="aboutItem" ref="aboutAction"/>
+                <viewItem id="customersItem"
+                          text="msg://customersItem.text"
+                          icon="USERS"
+                          viewId="Customer.list"
+                          openMode="DIALOG"/>
+                <separator/>
+                <textItem id="phoneItem" text="msg://phoneItem.text" icon="PHONE"/>
+                <componentItem id="messagesItem">
+                    <hbox padding="false" alignItems="CENTER">
+                        <icon icon="ENVELOPE"/>
+                        <span text="msg://messagesItem.text"/>
+                        <badge text="3"/>
+                    </hbox>
+                </componentItem>
+            </items>
+        </userMenu>
+    </layout>
+</view>

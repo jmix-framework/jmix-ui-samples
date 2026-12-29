@@ -10,6 +10,7 @@
             <text message="interaction.title" route="button-simple" component="h4"/>
             <tag text="button" route="button-simple" classNames="overview-tag-font overview-tag-grey"/>
             <tag text="dropdownButton" route="dropdown-button-simple" classNames="overview-tag-font overview-tag-grey"/>
+            <tag text="userMenu" route="user-menu-simple" classNames="overview-tag-font overview-tag-grey"/>
             <tag text="switch" route="switch-simple" classNames="overview-tag-font overview-tag-grey"/>
             <tag text="checkbox" route="checkbox-simple" classNames="overview-tag-font overview-tag-grey"/>
             <tag text="checkboxGroup" route="checkbox-group-simple" classNames="overview-tag-font overview-tag-grey"/>

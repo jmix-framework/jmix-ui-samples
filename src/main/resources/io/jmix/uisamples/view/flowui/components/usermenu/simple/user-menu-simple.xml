@@ -1,0 +1,12 @@
+<view xmlns="http://jmix.io/schema/flowui/view">
+    <layout>
+        <userMenu id="userMenu">
+            <items>
+                <textItem id="profileItem" text="msg://profileItem.text" icon="USER"/>
+                <textItem id="settingsItem" text="msg://settingsItem.text" icon="COG"/>
+                <separator/>
+                <textItem id="helpItem" text="msg://helpItem.text" icon="QUESTION_CIRCLE"/>
+            </items>
+        </userMenu>
+    </layout>
+</view>

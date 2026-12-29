@@ -1,0 +1,20 @@
+<view xmlns="http://jmix.io/schema/flowui/view">
+    <layout>
+        <userMenu id="userMenu">
+            <items>
+                <textItem id="helpItem" text="msg://helpItem.text" icon="QUESTION_CIRCLE">
+                    <items>
+                        <textItem id="documentationItem" text="msg://documentationItem.text" icon="BOOK"/>
+                        <separator/>
+                        <textItem id="contactItem" text="msg://contactItem.text" icon="COMMENTS">
+                            <items>
+                                <textItem id="emailItem" text="msg://emailItem.text" icon="ENVELOPE"/>
+                                <textItem id="phoneItem" text="msg://phoneItem.text" icon="PHONE"/>
+                            </items>
+                        </textItem>
+                    </items>
+                </textItem>
+            </items>
+        </userMenu>
+    </layout>
+</view>

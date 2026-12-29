@@ -706,6 +706,17 @@
             </item>
             <item id="twin-column-theme-variant" page="twinColumn" anchor="variants"/>
         </menu>
+        <menu id="user-menu" isNew="true">
+            <item id="user-menu-simple" page="userMenu"/>
+            <item id="user-menu-items" page="userMenu" anchor="_elements"/>
+            <item id="user-menu-nested-items" page="userMenu" anchor="nested-items"/>
+            <item id="user-menu-renderer" page="userMenu" anchor="renderers">
+                <otherFiles>
+                    <file name="{currentTheme}/components/user-menu-renderer.css"/>
+                </otherFiles>
+            </item>
+            <item id="user-menu-predefined-actions" url="flow-ui/actions" page="user-menu-actions"/>
+        </menu>
         <menu id="value-picker">
             <item id="value-picker-simple" page="valuePicker"/>
             <item id="value-picker-dataaware" page="valuePicker">

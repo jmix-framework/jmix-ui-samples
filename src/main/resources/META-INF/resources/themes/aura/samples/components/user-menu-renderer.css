@@ -1,0 +1,43 @@
+.user-menu-renderer-info {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    column-gap: var(--vaadin-gap-s);
+    padding: var(--vaadin-padding-s);
+    color: var(--vaadin-text-color);
+    line-height: 1.25;
+    text-align: start;
+}
+
+.user-menu-renderer-info > vaadin-avatar {
+    grid-area: 1 / 1 / span 2;
+}
+
+.user-menu-renderer-info > .name {
+    font-weight: 600;
+}
+
+.user-menu-renderer-info > .caption {
+    grid-area: 2 / 2;
+    color: var(--vaadin-text-color-secondary);
+    font-size: var(--aura-font-size-xs);
+    font-weight: 400;
+}
+
+.user-menu-renderer-button {
+    padding: var(--vaadin-padding-xs) var(--vaadin-padding-s);
+}
+
+.user-menu-renderer-button > .caption::before {
+    content: '';
+    display: inline-block;
+    width: 0.5em;
+    height: 0.5em;
+    margin-inline-end: var(--vaadin-gap-xs);
+    border-radius: 50%;
+    background: var(--aura-green);
+}
+
+.user-menu-renderer-button > vaadin-icon {
+    grid-area: 1 / 3 / span 2;
+}

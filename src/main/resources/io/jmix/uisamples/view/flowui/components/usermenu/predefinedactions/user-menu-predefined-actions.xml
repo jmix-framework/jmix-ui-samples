@@ -1,0 +1,11 @@
+<view xmlns="http://jmix.io/schema/flowui/view">
+    <layout>
+        <userMenu id="userMenu">
+            <items>
+                <actionItem id="themeSwitchItem">
+                    <action id="themeSwitchAction" type="userMenu_themeSwitch"/>
+                </actionItem>
+            </items>
+        </userMenu>
+    </layout>
+</view>
