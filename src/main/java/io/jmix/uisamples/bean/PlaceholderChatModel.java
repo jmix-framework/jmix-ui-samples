@@ -141,7 +141,7 @@ public class PlaceholderChatModel implements ChatModel {
     private final Duration tokenDelay;
 
     public PlaceholderChatModel() {
-        this(Duration.ofSeconds(1), Duration.ofMillis(60));
+        this(Duration.ofSeconds(1), Duration.ofMillis(20));
     }
 
     public PlaceholderChatModel(Duration subscriptionDelay, Duration tokenDelay) {

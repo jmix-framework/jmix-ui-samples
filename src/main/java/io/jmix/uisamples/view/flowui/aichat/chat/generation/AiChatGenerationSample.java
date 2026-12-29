@@ -40,6 +40,13 @@ public class AiChatGenerationSample extends StandardView {
     @Autowired
     private Notifications notifications;
 
+    private String generationFailedTitle;
+
+    @Subscribe
+    public void onInit(final InitEvent event) {
+        generationFailedTitle = messageBundle.getMessage("generationFailed.notification");
+    }
+
     @Install(to = "chat", subject = "llmProvider")
     private Flux<String> llmProvider(final LlmProvider.LlmRequest request) {
         return chatClient.prompt()
@@ -56,8 +63,7 @@ public class AiChatGenerationSample extends StandardView {
 
     @Subscribe("chat")
     public void onChatGenerationFailed(final GenerationFailedEvent<SimpleAiChatMessage> event) {
-        notifications.create(messageBundle.getMessage("generationFailed.notification"),
-                        event.getError().getMessage())
+        notifications.create(generationFailedTitle, event.getError().getMessage())
                 .withPosition(Notification.Position.BOTTOM_END)
                 .show();
     }

@@ -1563,6 +1563,13 @@
                         <file name="io/jmix/uisamples/UiSamplesAiConfiguration.java"/>
                     </otherFiles>
                 </item>
+                <item id="ai-chat-assistant-component-renderer" page="aiChat" splitEnabled="true" isNew="true">
+                    <otherFiles>
+                        <file name="io/jmix/uisamples/view/flowui/aichat/chat/assistantcomponentrenderer/SourcedChatMessage.java"/>
+                        <file name="io/jmix/uisamples/bean/PlaceholderChatModel.java"/>
+                        <file name="io/jmix/uisamples/UiSamplesAiConfiguration.java"/>
+                    </otherFiles>
+                </item>
                 <item id="ai-chat-theme-variant" page="aiChat" anchor="chat-theme-variants"
                       splitEnabled="true">
                     <otherFiles>
